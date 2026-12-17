@@ -38,7 +38,7 @@ node scripts/generer-visuels.js
 
 - [x] Cadrage
 - [x] Maquettes (design intégré directement en HTML/CSS)
-- [ ] Interfaces statiques (en cours : accueil, catalogue)
+- [ ] Interfaces statiques (en cours : accueil, catalogue, création sur mesure)
 - [ ] Base de données
 - [ ] Back-end
 - [ ] Front dynamique

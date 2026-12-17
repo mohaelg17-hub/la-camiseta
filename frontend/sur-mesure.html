@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Création sur mesure | LA CAMISETA</title>
+  <meta name="description" content="Créez votre maillot de football sur mesure : choisissez motif, couleurs, col, nom et numéro, puis envoyez votre projet à LA CAMISETA pour recevoir un devis.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/maillot-svg.js" defer></script>
+  <script src="js/atelier.js" defer></script>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <p class="bandeau">Clubs, futsal, associations, entreprises : <a href="sur-mesure.html">lancez votre projet sur mesure</a></p>
+
+  <header class="entete">
+    <div class="conteneur entete__inner">
+      <a class="logo" href="index.html" aria-label="LA CAMISETA, accueil">
+        <span class="logo__symbole" aria-hidden="true"></span>La Camiseta
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__liste">
+          <li><a class="nav__lien" href="maillots.html">Nos maillots</a></li>
+          <li><a class="nav__lien" href="sur-mesure.html" aria-current="page">Sur mesure</a></li>
+          <li><a class="nav__lien" href="realisations.html">Réalisations</a></li>
+          <li><a class="nav__lien" href="comment-ca-marche.html">Comment ça marche</a></li>
+        </ul>
+      </nav>
+
+      <div class="actions">
+        <a class="icone-btn" href="maillots.html" aria-label="Rechercher un maillot">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        </a>
+        <a class="icone-btn cache-mobile" href="connexion.html" aria-label="Mon compte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+        </a>
+        <a class="icone-btn" href="panier.html" aria-label="Panier, 0 article">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="compteur" aria-hidden="true">0</span>
+        </a>
+        <button class="icone-btn burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu-mobile" id="menu-mobile" aria-label="Menu" role="dialog" aria-modal="true">
+    <div class="menu-mobile__haut">
+      <span class="logo"><span class="logo__symbole" aria-hidden="true"></span>La Camiseta</span>
+      <button class="icone-btn" type="button" data-fermer-menu aria-label="Fermer le menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <ul class="menu-mobile__liste">
+      <li><a href="maillots.html">Nos maillots <span aria-hidden="true">→</span></a></li>
+      <li><a href="sur-mesure.html">Sur mesure <span aria-hidden="true">→</span></a></li>
+      <li><a href="realisations.html">Réalisations <span aria-hidden="true">→</span></a></li>
+      <li><a href="comment-ca-marche.html">Comment ça marche <span aria-hidden="true">→</span></a></li>
+      <li><a href="a-propos.html">À propos <span aria-hidden="true">→</span></a></li>
+      <li><a href="faq.html">FAQ <span aria-hidden="true">→</span></a></li>
+      <li><a href="contact.html">Contact <span aria-hidden="true">→</span></a></li>
+    </ul>
+    <div class="menu-mobile__ctas">
+      <a class="btn btn--primaire" href="devis.html">Demander un devis</a>
+      <a class="btn btn--contour" href="connexion.html">Se connecter</a>
+    </div>
+  </div>
+
+  <main id="contenu">
+
+    <!-- EN-TÊTE -->
+    <section class="page-tete" aria-labelledby="page-titre">
+      <div class="conteneur">
+        <nav class="ariane" aria-label="Fil d'Ariane">
+          <ol><li><a href="index.html">Accueil</a></li><li aria-current="page">Création sur mesure</li></ol>
+        </nav>
+        <p class="surtitre">Création sur mesure</p>
+        <h1 class="page-tete__titre" id="page-titre">Créez le maillot <em>de votre équipe.</em></h1>
+        <p class="page-tete__texte">Composez une première idée dans l'atelier, ajoutez vos logos et inspirations : notre équipe la transforme en un design unique et vous envoie un devis.</p>
+        <ol class="parcours">
+          <li><span>1</span>Je compose mon maillot</li>
+          <li><span>2</span>J'envoie mon projet</li>
+          <li><span>3</span>Je reçois une proposition</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ATELIER -->
+    <section class="section" aria-labelledby="atelier-titre">
+      <div class="conteneur">
+        <div class="section__tete">
+          <div>
+            <p class="surtitre">Étape 1</p>
+            <h2 class="section__titre" id="atelier-titre">L'atelier</h2>
+            <p class="section__intro">Testez motifs et couleurs : l'aperçu se met à jour en direct. Ce n'est qu'un point de départ, tout reste ajustable avec notre équipe.</p>
+          </div>
+        </div>
+
+        <form class="atelier" id="atelier" aria-label="Composer mon maillot">
+          <div class="apercu">
+            <div class="apercu__scene">
+              <div class="apercu__maillot" id="apercu" role="img" aria-label="Aperçu du maillot"></div>
+            </div>
+            <div class="apercu__barre">
+              <div class="bascule" role="group" aria-label="Vue du maillot">
+                <button type="button" data-vue="avant" aria-pressed="true">Avant</button>
+                <button type="button" data-vue="arriere" aria-pressed="false">Arrière</button>
+              </div>
+              <button type="button" class="lien-discret" id="reinitialiser">Réinitialiser</button>
+            </div>
+          </div>
+
+          <div class="reglages">
+            <fieldset class="reglage">
+              <legend>Motif <small id="motif-choisi">Rayures</small></legend>
+              <div class="choix-motifs">
+              <div class="carte-choix">
+                <input type="radio" name="motif" id="motif-uni" value="uni">
+                <label for="motif-uni"><span class="vignette" data-vignette="uni" aria-hidden="true"></span>Uni</label>
+              </div>
+              <div class="carte-choix">
+                <input type="radio" name="motif" id="motif-rayures" value="rayures" checked>
+                <label for="motif-rayures"><span class="vignette" data-vignette="rayures" aria-hidden="true"></span>Rayures</label>
+              </div>
+              <div class="carte-choix">
+                <input type="radio" name="motif" id="motif-fines-rayures" value="fines-rayures">
+                <label for="motif-fines-rayures"><span class="vignette" data-vignette="fines-rayures" aria-hidden="true"></span>Fines rayures</label>
+              </div>
+              <div class="carte-choix">
+                <input type="radio" name="motif" id="motif-cerceaux" value="cerceaux">
+                <label for="motif-cerceaux"><span class="vignette" data-vignette="cerceaux" aria-hidden="true"></span>Cerceaux</label>
+              </div>
+              <div class="carte-choix">
+                <input type="radio" name="motif" id="motif-echarpe" value="echarpe">
+                <label for="motif-echarpe"><span class="vignette" data-vignette="echarpe" aria-hidden="true"></span>Écharpe</label>
+              </div>
+              <div class="carte-choix">
+                <input type="radio" name="motif" id="motif-moities" value="moities">
+                <label for="motif-moities"><span class="vignette" data-vignette="moities" aria-hidden="true"></span>Moitiés</label>
+              </div>
+              <div class="carte-choix">
+                <input type="radio" name="motif" id="motif-quartiers" value="quartiers">
+                <label for="motif-quartiers"><span class="vignette" data-vignette="quartiers" aria-hidden="true"></span>Quartiers</label>
+              </div>
+              <div class="carte-choix">
+                <input type="radio" name="motif" id="motif-chevron" value="chevron">
+                <label for="motif-chevron"><span class="vignette" data-vignette="chevron" aria-hidden="true"></span>Chevron</label>
+              </div>
+              <div class="carte-choix">
+                <input type="radio" name="motif" id="motif-bande-centrale" value="bande-centrale">
+                <label for="motif-bande-centrale"><span class="vignette" data-vignette="bande-centrale" aria-hidden="true"></span>Bande centrale</label>
+              </div>
+              <div class="carte-choix">
+                <input type="radio" name="motif" id="motif-degrade" value="degrade">
+                <label for="motif-degrade"><span class="vignette" data-vignette="degrade" aria-hidden="true"></span>Dégradé</label>
+              </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="reglage">
+              <legend>Couleurs</legend>
+              <p class="reglage__sous" id="lbl-c1">Couleur principale <output data-sortie="couleur1">Blanc</output></p>
+              <div class="pastilles" role="radiogroup" aria-labelledby="lbl-c1">
+                <div class="pastille">
+                  <input type="radio" name="couleur1" id="couleur1-blanc" value="#FFFFFF" data-nom="Blanc" checked>
+                  <label for="couleur1-blanc" style="--c:#FFFFFF;--coche:#0B0D10" title="Blanc"><span class="visuellement-cache">Blanc</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur1" id="couleur1-noir" value="#0B0D10" data-nom="Noir">
+                  <label for="couleur1-noir" style="--c:#0B0D10" title="Noir"><span class="visuellement-cache">Noir</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur1" id="couleur1-orange" value="#FF5A1F" data-nom="Orange">
+                  <label for="couleur1-orange" style="--c:#FF5A1F;--coche:#0B0D10" title="Orange"><span class="visuellement-cache">Orange</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur1" id="couleur1-rouge" value="#D0021B" data-nom="Rouge">
+                  <label for="couleur1-rouge" style="--c:#D0021B" title="Rouge"><span class="visuellement-cache">Rouge</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur1" id="couleur1-bordeaux" value="#6E1423" data-nom="Bordeaux">
+                  <label for="couleur1-bordeaux" style="--c:#6E1423" title="Bordeaux"><span class="visuellement-cache">Bordeaux</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur1" id="couleur1-jaune" value="#FFD100" data-nom="Jaune">
+                  <label for="couleur1-jaune" style="--c:#FFD100;--coche:#0B0D10" title="Jaune"><span class="visuellement-cache">Jaune</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur1" id="couleur1-vert" value="#138A43" data-nom="Vert">
+                  <label for="couleur1-vert" style="--c:#138A43" title="Vert"><span class="visuellement-cache">Vert</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur1" id="couleur1-ciel" value="#6CABDD" data-nom="Bleu ciel">
+                  <label for="couleur1-ciel" style="--c:#6CABDD;--coche:#0B0D10" title="Bleu ciel"><span class="visuellement-cache">Bleu ciel</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur1" id="couleur1-cobalt" value="#2457FF" data-nom="Bleu cobalt">
+                  <label for="couleur1-cobalt" style="--c:#2457FF" title="Bleu cobalt"><span class="visuellement-cache">Bleu cobalt</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur1" id="couleur1-marine" value="#0D2240" data-nom="Marine">
+                  <label for="couleur1-marine" style="--c:#0D2240" title="Marine"><span class="visuellement-cache">Marine</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur1" id="couleur1-violet" value="#5B2A86" data-nom="Violet">
+                  <label for="couleur1-violet" style="--c:#5B2A86" title="Violet"><span class="visuellement-cache">Violet</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur1" id="couleur1-gris" value="#9AA3AD" data-nom="Gris">
+                  <label for="couleur1-gris" style="--c:#9AA3AD;--coche:#0B0D10" title="Gris"><span class="visuellement-cache">Gris</span></label>
+                </div>
+              </div>
+              <p class="reglage__sous" id="lbl-c2">Couleur du motif et des manches <output data-sortie="couleur2">Orange</output></p>
+              <div class="pastilles" role="radiogroup" aria-labelledby="lbl-c2">
+                <div class="pastille">
+                  <input type="radio" name="couleur2" id="couleur2-blanc" value="#FFFFFF" data-nom="Blanc">
+                  <label for="couleur2-blanc" style="--c:#FFFFFF;--coche:#0B0D10" title="Blanc"><span class="visuellement-cache">Blanc</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur2" id="couleur2-noir" value="#0B0D10" data-nom="Noir">
+                  <label for="couleur2-noir" style="--c:#0B0D10" title="Noir"><span class="visuellement-cache">Noir</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur2" id="couleur2-orange" value="#FF5A1F" data-nom="Orange" checked>
+                  <label for="couleur2-orange" style="--c:#FF5A1F;--coche:#0B0D10" title="Orange"><span class="visuellement-cache">Orange</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur2" id="couleur2-rouge" value="#D0021B" data-nom="Rouge">
+                  <label for="couleur2-rouge" style="--c:#D0021B" title="Rouge"><span class="visuellement-cache">Rouge</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur2" id="couleur2-bordeaux" value="#6E1423" data-nom="Bordeaux">
+                  <label for="couleur2-bordeaux" style="--c:#6E1423" title="Bordeaux"><span class="visuellement-cache">Bordeaux</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur2" id="couleur2-jaune" value="#FFD100" data-nom="Jaune">
+                  <label for="couleur2-jaune" style="--c:#FFD100;--coche:#0B0D10" title="Jaune"><span class="visuellement-cache">Jaune</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur2" id="couleur2-vert" value="#138A43" data-nom="Vert">
+                  <label for="couleur2-vert" style="--c:#138A43" title="Vert"><span class="visuellement-cache">Vert</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur2" id="couleur2-ciel" value="#6CABDD" data-nom="Bleu ciel">
+                  <label for="couleur2-ciel" style="--c:#6CABDD;--coche:#0B0D10" title="Bleu ciel"><span class="visuellement-cache">Bleu ciel</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur2" id="couleur2-cobalt" value="#2457FF" data-nom="Bleu cobalt">
+                  <label for="couleur2-cobalt" style="--c:#2457FF" title="Bleu cobalt"><span class="visuellement-cache">Bleu cobalt</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur2" id="couleur2-marine" value="#0D2240" data-nom="Marine">
+                  <label for="couleur2-marine" style="--c:#0D2240" title="Marine"><span class="visuellement-cache">Marine</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur2" id="couleur2-violet" value="#5B2A86" data-nom="Violet">
+                  <label for="couleur2-violet" style="--c:#5B2A86" title="Violet"><span class="visuellement-cache">Violet</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur2" id="couleur2-gris" value="#9AA3AD" data-nom="Gris">
+                  <label for="couleur2-gris" style="--c:#9AA3AD;--coche:#0B0D10" title="Gris"><span class="visuellement-cache">Gris</span></label>
+                </div>
+              </div>
+              <p class="reglage__sous" id="lbl-c3">Finitions : col, poignets, marquage <output data-sortie="couleur3">Noir</output></p>
+              <div class="pastilles" role="radiogroup" aria-labelledby="lbl-c3">
+                <div class="pastille">
+                  <input type="radio" name="couleur3" id="couleur3-blanc" value="#FFFFFF" data-nom="Blanc">
+                  <label for="couleur3-blanc" style="--c:#FFFFFF;--coche:#0B0D10" title="Blanc"><span class="visuellement-cache">Blanc</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur3" id="couleur3-noir" value="#0B0D10" data-nom="Noir" checked>
+                  <label for="couleur3-noir" style="--c:#0B0D10" title="Noir"><span class="visuellement-cache">Noir</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur3" id="couleur3-orange" value="#FF5A1F" data-nom="Orange">
+                  <label for="couleur3-orange" style="--c:#FF5A1F;--coche:#0B0D10" title="Orange"><span class="visuellement-cache">Orange</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur3" id="couleur3-rouge" value="#D0021B" data-nom="Rouge">
+                  <label for="couleur3-rouge" style="--c:#D0021B" title="Rouge"><span class="visuellement-cache">Rouge</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur3" id="couleur3-bordeaux" value="#6E1423" data-nom="Bordeaux">
+                  <label for="couleur3-bordeaux" style="--c:#6E1423" title="Bordeaux"><span class="visuellement-cache">Bordeaux</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur3" id="couleur3-jaune" value="#FFD100" data-nom="Jaune">
+                  <label for="couleur3-jaune" style="--c:#FFD100;--coche:#0B0D10" title="Jaune"><span class="visuellement-cache">Jaune</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur3" id="couleur3-vert" value="#138A43" data-nom="Vert">
+                  <label for="couleur3-vert" style="--c:#138A43" title="Vert"><span class="visuellement-cache">Vert</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur3" id="couleur3-ciel" value="#6CABDD" data-nom="Bleu ciel">
+                  <label for="couleur3-ciel" style="--c:#6CABDD;--coche:#0B0D10" title="Bleu ciel"><span class="visuellement-cache">Bleu ciel</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur3" id="couleur3-cobalt" value="#2457FF" data-nom="Bleu cobalt">
+                  <label for="couleur3-cobalt" style="--c:#2457FF" title="Bleu cobalt"><span class="visuellement-cache">Bleu cobalt</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur3" id="couleur3-marine" value="#0D2240" data-nom="Marine">
+                  <label for="couleur3-marine" style="--c:#0D2240" title="Marine"><span class="visuellement-cache">Marine</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur3" id="couleur3-violet" value="#5B2A86" data-nom="Violet">
+                  <label for="couleur3-violet" style="--c:#5B2A86" title="Violet"><span class="visuellement-cache">Violet</span></label>
+                </div>
+                <div class="pastille">
+                  <input type="radio" name="couleur3" id="couleur3-gris" value="#9AA3AD" data-nom="Gris">
+                  <label for="couleur3-gris" style="--c:#9AA3AD;--coche:#0B0D10" title="Gris"><span class="visuellement-cache">Gris</span></label>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="reglage">
+              <legend>Col et manches</legend>
+              <div class="puces-choix">
+                <div class="puce-choix"><input type="radio" name="col" id="col-rond" value="rond" checked><label for="col-rond">Col rond</label></div>
+                <div class="puce-choix"><input type="radio" name="col" id="col-v" value="v"><label for="col-v">Col V</label></div>
+                <div class="puce-choix"><input type="radio" name="col" id="col-polo" value="polo"><label for="col-polo">Col polo</label></div>
+              </div>
+              <label class="interrupteur" for="manches">Manches de la couleur du motif <input type="checkbox" id="manches" name="manches"></label>
+            </fieldset>
+
+            <fieldset class="reglage">
+              <legend>Marquage <small>facultatif</small></legend>
+              <div class="champs champs--2">
+                <div class="champ">
+                  <label for="nom-dos">Nom au dos</label>
+                  <input type="text" id="nom-dos" name="nom" maxlength="12" placeholder="Ex. : MARTIN" autocomplete="off">
+                </div>
+                <div class="champ">
+                  <label for="numero">Numéro</label>
+                  <input type="text" id="numero" name="numero" inputmode="numeric" pattern="[0-9]{1,2}" maxlength="2" placeholder="Ex. : 10" autocomplete="off">
+                </div>
+                <div class="champ" style="grid-column:1/-1">
+                  <label for="sponsor">Texte sponsor (devant)</label>
+                  <input type="text" id="sponsor" name="sponsor" maxlength="14" placeholder="Ex. : BOULANGERIE DU PORT" autocomplete="off">
+                  <span class="champ__aide">Vos logos (écusson, sponsors) se joignent à l'étape suivante.</span>
+                </div>
+              </div>
+            </fieldset>
+
+            <div style="padding-top:1rem">
+              <a class="btn btn--primaire" href="#projet">J'envoie mon projet <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FORMULAIRE PROJET -->
+    <section class="section section--grise" id="projet" aria-labelledby="projet-titre">
+      <div class="conteneur">
+        <div class="section__tete">
+          <div>
+            <p class="surtitre">Étape 2</p>
+            <h2 class="section__titre" id="projet-titre">Parlez-nous de votre projet</h2>
+            <p class="section__intro">Nous revenons vers vous avec une proposition de design et un devis personnalisé. Les champs marqués d'un <span aria-hidden="true">*</span> sont obligatoires.</p>
+          </div>
+        </div>
+
+        <div class="projet">
+          <aside class="recap" aria-labelledby="recap-titre">
+            <h3 class="recap__titre" id="recap-titre">Votre maillot</h3>
+            <div class="recap__visuels" id="recap-visuels" aria-hidden="true"></div>
+            <dl class="recap__liste" id="recap-liste"></dl>
+            <a class="lien-discret" href="#atelier">Modifier dans l'atelier</a>
+          </aside>
+
+          <div>
+            <form class="formulaire" id="formulaire-projet" action="/api/devis" method="post" enctype="multipart/form-data" novalidate>
+              <div class="alerte" id="alerte" role="alert" tabindex="-1" hidden></div>
+              <input type="hidden" name="design" id="design">
+
+              <fieldset class="formulaire__bloc">
+                <legend>Vous</legend>
+                <div class="champs champs--2">
+                  <div class="champ">
+                    <label for="nom">Nom et prénom <span class="req" aria-hidden="true">*</span></label>
+                    <input type="text" id="nom" name="nom" required autocomplete="name" aria-describedby="nom-err">
+                    <span class="champ__erreur" id="nom-err"></span>
+                  </div>
+                  <div class="champ">
+                    <label for="email">E-mail <span class="req" aria-hidden="true">*</span></label>
+                    <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-err">
+                    <span class="champ__erreur" id="email-err"></span>
+                  </div>
+                  <div class="champ">
+                    <label for="telephone">Téléphone</label>
+                    <input type="tel" id="telephone" name="telephone" autocomplete="tel" pattern="^(\+33|0)[1-9]( ?[0-9]{2}){4}$" aria-describedby="telephone-aide telephone-err">
+                    <span class="champ__aide" id="telephone-aide">Pour échanger plus vite sur votre projet.</span>
+                    <span class="champ__erreur" id="telephone-err"></span>
+                  </div>
+                  <div class="champ">
+                    <label for="structure">Vous êtes <span class="req" aria-hidden="true">*</span></label>
+                    <select id="structure" name="structure" required aria-describedby="structure-err">
+                      <option value="">Choisir…</option>
+                      <option value="club">Un club de football</option>
+                      <option value="futsal">Une équipe de futsal</option>
+                      <option value="association">Une association</option>
+                      <option value="ecole">Une école</option>
+                      <option value="entreprise">Une entreprise</option>
+                      <option value="amis">Un groupe d'amis</option>
+                      <option value="autre">Autre</option>
+                    </select>
+                    <span class="champ__erreur" id="structure-err"></span>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="formulaire__bloc">
+                <legend>Votre commande</legend>
+                <div class="champs champs--2">
+                  <div class="champ">
+                    <label for="equipe">Nom de l'équipe</label>
+                    <input type="text" id="equipe" name="equipe" maxlength="80">
+                  </div>
+                  <div class="champ">
+                    <label for="quantite">Nombre de maillots estimé <span class="req" aria-hidden="true">*</span></label>
+                    <input type="number" id="quantite" name="quantite" min="1" max="2000" required inputmode="numeric" aria-describedby="quantite-err">
+                    <span class="champ__erreur" id="quantite-err"></span>
+                  </div>
+                  <div class="champ">
+                    <label for="date">Date souhaitée</label>
+                    <input type="date" id="date" name="date_souhaitee" aria-describedby="date-aide date-err">
+                    <span class="champ__aide" id="date-aide">Début de saison, tournoi, événement…</span>
+                    <span class="champ__erreur" id="date-err"></span>
+                  </div>
+                </div>
+                <div class="champ">
+                  <label for="message">Votre projet <span class="req" aria-hidden="true">*</span></label>
+                  <textarea id="message" name="message" required minlength="20" maxlength="2000" aria-describedby="message-aide message-err" placeholder="Votre identité, vos couleurs, ce que vous aimez ou n'aimez pas…"></textarea>
+                  <span class="champ__aide" id="message-aide">20 caractères minimum.</span>
+                  <span class="champ__erreur" id="message-err"></span>
+                </div>
+              </fieldset>
+
+              <fieldset class="formulaire__bloc">
+                <legend>Logos et inspirations</legend>
+                <div class="champ">
+                  <span class="champ__label" id="fichiers-label">Fichiers joints</span>
+                  <div class="depot" id="depot">
+                    <input type="file" id="fichiers" name="fichiers" multiple accept=".png,.jpg,.jpeg,.svg,.pdf,image/png,image/jpeg,image/svg+xml,application/pdf" aria-labelledby="fichiers-label" aria-describedby="fichiers-aide fichiers-err">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+                    <span class="depot__texte"><strong>Choisir des fichiers</strong> ou glissez-les ici</span>
+                    <span class="champ__aide" id="fichiers-aide">PNG, JPG, SVG ou PDF · 3 fichiers maximum · 5 Mo par fichier</span>
+                  </div>
+                  <ul class="fichiers" id="liste-fichiers" aria-live="polite"></ul>
+                  <span class="champ__erreur" id="fichiers-err"></span>
+                </div>
+              </fieldset>
+
+              <div class="formulaire__envoi">
+                <label class="case" for="rgpd">
+                  <input type="checkbox" id="rgpd" name="rgpd" required aria-describedby="rgpd-err">
+                  <span>J'accepte que LA CAMISETA utilise ces informations pour répondre à ma demande, conformément à la <a href="confidentialite.html">politique de confidentialité</a>. <span class="req" aria-hidden="true">*</span></span>
+                </label>
+                <span class="champ__erreur" id="rgpd-err"></span>
+                <button class="btn btn--primaire" type="submit">Envoyer mon projet <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                <p class="mention">Réponse sous quelques jours ouvrés (délai de démonstration). Aucun engagement : le devis est gratuit.</p>
+              </div>
+            </form>
+
+            <div class="confirmation" id="confirmation" tabindex="-1" hidden>
+              <span class="confirmation__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></span>
+              <h3>Projet bien reçu !</h3>
+              <p>Merci <strong data-conf="nom"></strong>. Votre demande <strong data-conf="ref"></strong> est enregistrée. Un accusé de réception a été envoyé à <strong data-conf="email"></strong> et notre équipe revient vers vous avec une proposition.</p>
+              <p class="mention" style="color:var(--gris-clair-texte)">Version de démonstration : l'envoi réel sera branché sur le serveur à l'étape back-end.</p>
+              <a class="btn btn--primaire" href="maillots.html">Voir les maillots</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied__grille">
+        <div class="pied__marque">
+          <a class="logo" href="index.html"><span class="logo__symbole" aria-hidden="true"></span>La Camiseta</a>
+          <p>Maillots de football personnalisés pour clubs, futsal, associations et entreprises. Un maillot qui vous ressemble.</p>
+        </div>
+        <div>
+          <h2 class="pied__titre">Boutique</h2>
+          <ul class="pied__liste">
+            <li><a href="maillots.html">Nos maillots</a></li>
+            <li><a href="sur-mesure.html">Création sur mesure</a></li>
+            <li><a href="realisations.html">Réalisations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="pied__titre">Aide</h2>
+          <ul class="pied__liste">
+            <li><a href="comment-ca-marche.html">Comment ça marche</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="pied__titre">La marque</h2>
+          <ul class="pied__liste">
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="connexion.html">Mon compte</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pied__bas">
+        <p>© 2026 LA CAMISETA. Tarifs et délais affichés : données de démonstration.</p>
+        <ul>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="cgv.html">CGV</a></li>
+          <li><a href="confidentialite.html">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
