@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maillot | LA CAMISETA</title>
+  <meta name="description" content="Maillot de football personnalisable LA CAMISETA : choisissez la taille, ajoutez nom et numéro.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/maillot-svg.js" defer></script>
+  <script src="js/fiche.js" defer></script>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <p class="bandeau">Clubs, futsal, associations, entreprises : <a href="sur-mesure.html">lancez votre projet sur mesure</a></p>
+
+  <header class="entete">
+    <div class="conteneur entete__inner">
+      <a class="logo" href="index.html" aria-label="LA CAMISETA, accueil">
+        <span class="logo__symbole" aria-hidden="true"></span>La Camiseta
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__liste">
+          <li><a class="nav__lien" href="maillots.html" aria-current="page">Nos maillots</a></li>
+          <li><a class="nav__lien" href="sur-mesure.html">Sur mesure</a></li>
+          <li><a class="nav__lien" href="realisations.html">Réalisations</a></li>
+          <li><a class="nav__lien" href="comment-ca-marche.html">Comment ça marche</a></li>
+        </ul>
+      </nav>
+
+      <div class="actions">
+        <a class="icone-btn" href="maillots.html" aria-label="Rechercher un maillot">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        </a>
+        <a class="icone-btn cache-mobile" href="connexion.html" aria-label="Mon compte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+        </a>
+        <a class="icone-btn" href="panier.html" aria-label="Panier, 0 article">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="compteur" aria-hidden="true">0</span>
+        </a>
+        <button class="icone-btn burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu-mobile" id="menu-mobile" aria-label="Menu" role="dialog" aria-modal="true">
+    <div class="menu-mobile__haut">
+      <span class="logo"><span class="logo__symbole" aria-hidden="true"></span>La Camiseta</span>
+      <button class="icone-btn" type="button" data-fermer-menu aria-label="Fermer le menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <ul class="menu-mobile__liste">
+      <li><a href="maillots.html">Nos maillots <span aria-hidden="true">→</span></a></li>
+      <li><a href="sur-mesure.html">Sur mesure <span aria-hidden="true">→</span></a></li>
+      <li><a href="realisations.html">Réalisations <span aria-hidden="true">→</span></a></li>
+      <li><a href="comment-ca-marche.html">Comment ça marche <span aria-hidden="true">→</span></a></li>
+      <li><a href="a-propos.html">À propos <span aria-hidden="true">→</span></a></li>
+      <li><a href="faq.html">FAQ <span aria-hidden="true">→</span></a></li>
+      <li><a href="contact.html">Contact <span aria-hidden="true">→</span></a></li>
+    </ul>
+    <div class="menu-mobile__ctas">
+      <a class="btn btn--primaire" href="sur-mesure.html#projet">Demander un devis</a>
+      <a class="btn btn--contour" href="connexion.html">Se connecter</a>
+    </div>
+  </div>
+
+  <main id="contenu">
+
+    <div class="conteneur">
+      <nav class="ariane" aria-label="Fil d'Ariane">
+        <ol><li><a href="index.html">Accueil</a></li><li><a href="maillots.html">Nos maillots</a></li><li aria-current="page" data-ariane-nom>Maillot</li></ol>
+      </nav>
+      <div id="fiche" aria-live="polite" style="padding-top:1.25rem">
+        <p class="resultats">Chargement du maillot…</p>
+      </div>
+    </div>
+
+    <section class="section section--grise" aria-labelledby="suggestions-titre">
+      <div class="conteneur">
+        <div class="section__tete">
+          <div><p class="surtitre">À découvrir</p><h2 class="section__titre" id="suggestions-titre">Vous aimerez aussi</h2></div>
+          <a class="lien-fleche" href="maillots.html">Tous les maillots <span aria-hidden="true">→</span></a>
+        </div>
+        <ul class="grille-produits" id="suggestions"></ul>
+      </div>
+    </section>
+
+    <div class="notif" id="notif" role="status" hidden>
+      <p class="notif__titre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Ajouté au panier</p>
+      <div class="notif__ligne"><span data-notif-visuel aria-hidden="true"></span><div><p><strong data-notif-nom></strong></p><p data-notif-details></p></div></div>
+      <div class="notif__actions">
+        <button type="button" class="btn btn--contour" data-fermer-notif>Continuer</button>
+        <a class="btn btn--noir" href="panier.html">Voir le panier</a>
+      </div>
+    </div>
+
+    <template id="tpl-fiche">
+      <div class="fiche">
+        <div class="galerie">
+          <figure class="galerie__vue"><span data-vue="avant"></span><figcaption>Face</figcaption></figure>
+          <figure class="galerie__vue"><span data-vue="arriere"></span><figcaption>Dos</figcaption></figure>
+        </div>
+
+        <div class="fiche__infos">
+          <p class="fiche__univers" data-univers></p>
+          <h1 class="fiche__titre" data-nom></h1>
+          <p class="fiche__prix"><span data-prix></span> <span class="badge-demo">démo</span><small>Prix unitaire, flocage nom et numéro inclus (tarif de démonstration)</small></p>
+          <p class="fiche__desc" data-desc></p>
+          <p class="fiche__coloris"><strong>Coloris :</strong> <span data-coloris></span></p>
+
+          <form class="fiche__form" id="form-article" novalidate>
+            <fieldset class="fiche__bloc" id="bloc-tailles" aria-describedby="tailles-err">
+              <legend>Taille <small>Coupe ajustée : prenez votre taille habituelle</small></legend>
+              <div class="tailles">
+                <div class="taille"><input type="radio" name="taille" id="t0" value="6 ans"><label for="t0">6 ans</label></div>
+                <div class="taille"><input type="radio" name="taille" id="t1" value="8 ans"><label for="t1">8 ans</label></div>
+                <div class="taille"><input type="radio" name="taille" id="t2" value="10 ans"><label for="t2">10 ans</label></div>
+                <div class="taille"><input type="radio" name="taille" id="t3" value="12 ans"><label for="t3">12 ans</label></div>
+                <div class="taille"><input type="radio" name="taille" id="t4" value="XS"><label for="t4">XS</label></div>
+                <div class="taille"><input type="radio" name="taille" id="t5" value="S"><label for="t5">S</label></div>
+                <div class="taille"><input type="radio" name="taille" id="t6" value="M"><label for="t6">M</label></div>
+                <div class="taille"><input type="radio" name="taille" id="t7" value="L"><label for="t7">L</label></div>
+                <div class="taille"><input type="radio" name="taille" id="t8" value="XL"><label for="t8">XL</label></div>
+                <div class="taille"><input type="radio" name="taille" id="t9" value="XXL"><label for="t9">XXL</label></div>
+                <div class="taille"><input type="radio" name="taille" id="t10" value="3XL"><label for="t10">3XL</label></div>
+              </div>
+              <p class="champ__erreur" id="tailles-err" style="margin-top:.5rem"></p>
+            </fieldset>
+
+            <fieldset class="fiche__bloc">
+              <legend>Flocage <small>facultatif</small></legend>
+              <div class="champs champs--2">
+                <div class="champ"><label for="flocage-nom">Nom au dos</label><input type="text" id="flocage-nom" name="flocageNom" maxlength="12" autocomplete="off" placeholder="Ex. : MARTIN"></div>
+                <div class="champ"><label for="flocage-numero">Numéro</label><input type="text" id="flocage-numero" name="flocageNumero" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="Ex. : 10"></div>
+              </div>
+            </fieldset>
+
+            <fieldset class="fiche__bloc">
+              <legend>Quantité</legend>
+              <div class="quantite">
+                <button type="button" data-qte="-1" aria-label="Retirer un maillot">−</button>
+                <input type="number" name="quantite" id="quantite" value="1" min="1" max="99" aria-label="Quantité">
+                <button type="button" data-qte="1" aria-label="Ajouter un maillot">+</button>
+              </div>
+            </fieldset>
+
+            <div class="fiche__actions">
+              <button class="btn btn--primaire" type="submit">Ajouter au panier</button>
+              <a class="btn btn--contour" href="sur-mesure.html" data-atelier>Personnaliser ce modèle dans l'atelier</a>
+            </div>
+          </form>
+
+          <div class="details-liste">
+            <details class="accordeon">
+              <summary>Détails du produit</summary>
+              <div class="accordeon__contenu">
+                <ul>
+                  <li>Maillot de football manches courtes</li>
+                  <li>Matière, grammage et entretien : informations à confirmer par LA CAMISETA</li>
+                  <li>Disponible en tailles enfants et adultes</li>
+                </ul>
+              </div>
+            </details>
+            <details class="accordeon">
+              <summary>Personnalisation</summary>
+              <div class="accordeon__contenu">
+                <p>Ajoutez un nom (12 caractères maximum) et un numéro (0 à 99) au dos. Pour une commande d'équipe, ajoutez chaque joueur avec sa taille et son flocage.</p>
+                <p>Logo de club ou sponsor : passez par la <a class="lien-fleche" href="sur-mesure.html">création sur mesure</a>.</p>
+              </div>
+            </details>
+            <details class="accordeon">
+              <summary>Livraison et retours</summary>
+              <div class="accordeon__contenu">
+                <p>Délais, frais de livraison et conditions de retour : <strong>données à valider par LA CAMISETA</strong>. Les maillots floqués sont fabriqués à la demande.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </template>
+
+    <template id="tpl-introuvable">
+      <div class="fiche-vide">
+        <h1 class="section__titre">Maillot introuvable</h1>
+        <p class="catalogue__intro">Ce modèle n'existe pas ou n'est plus disponible.</p>
+        <a class="btn btn--noir" href="maillots.html">Voir tous les maillots <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </template>
+
+    <template id="tpl-carte">
+      <li class="produit">
+        <div class="produit__visuel">
+          <img class="vue-avant" src="" alt="" width="400" height="440" loading="lazy">
+          <img class="vue-arriere" src="" alt="" width="400" height="440" loading="lazy">
+        </div>
+        <h3 class="produit__nom"><a href=""></a></h3>
+        <p class="produit__meta"></p>
+        <p class="produit__prix"><span data-prix></span><span class="badge-demo">démo</span></p>
+      </li>
+    </template>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied__grille">
+        <div class="pied__marque">
+          <a class="logo" href="index.html"><span class="logo__symbole" aria-hidden="true"></span>La Camiseta</a>
+          <p>Maillots de football personnalisés pour clubs, futsal, associations et entreprises. Un maillot qui vous ressemble.</p>
+        </div>
+        <div>
+          <h2 class="pied__titre">Boutique</h2>
+          <ul class="pied__liste">
+            <li><a href="maillots.html">Nos maillots</a></li>
+            <li><a href="sur-mesure.html">Création sur mesure</a></li>
+            <li><a href="realisations.html">Réalisations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="pied__titre">Aide</h2>
+          <ul class="pied__liste">
+            <li><a href="comment-ca-marche.html">Comment ça marche</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="pied__titre">La marque</h2>
+          <ul class="pied__liste">
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="connexion.html">Mon compte</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pied__bas">
+        <p>© 2026 LA CAMISETA. Tarifs et délais affichés : données de démonstration.</p>
+        <ul>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="cgv.html">CGV</a></li>
+          <li><a href="confidentialite.html">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À propos | LA CAMISETA</title>
+  <meta name="description" content="LA CAMISETA, marque de maillots de football personnalisés née en 2022 : notre histoire, nos valeurs et notre façon de travailler.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <p class="bandeau">Clubs, futsal, associations, entreprises : <a href="sur-mesure.html">lancez votre projet sur mesure</a></p>
+
+  <header class="entete">
+    <div class="conteneur entete__inner">
+      <a class="logo" href="index.html" aria-label="LA CAMISETA, accueil">
+        <span class="logo__symbole" aria-hidden="true"></span>La Camiseta
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__liste">
+          <li><a class="nav__lien" href="maillots.html">Nos maillots</a></li>
+          <li><a class="nav__lien" href="sur-mesure.html">Sur mesure</a></li>
+          <li><a class="nav__lien" href="realisations.html">Réalisations</a></li>
+          <li><a class="nav__lien" href="comment-ca-marche.html">Comment ça marche</a></li>
+        </ul>
+      </nav>
+
+      <div class="actions">
+        <a class="icone-btn" href="maillots.html" aria-label="Rechercher un maillot">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        </a>
+        <a class="icone-btn cache-mobile" href="connexion.html" aria-label="Mon compte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+        </a>
+        <a class="icone-btn" href="panier.html" aria-label="Panier, 0 article">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="compteur" aria-hidden="true">0</span>
+        </a>
+        <button class="icone-btn burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu-mobile" id="menu-mobile" aria-label="Menu" role="dialog" aria-modal="true">
+    <div class="menu-mobile__haut">
+      <span class="logo"><span class="logo__symbole" aria-hidden="true"></span>La Camiseta</span>
+      <button class="icone-btn" type="button" data-fermer-menu aria-label="Fermer le menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <ul class="menu-mobile__liste">
+      <li><a href="maillots.html">Nos maillots <span aria-hidden="true">→</span></a></li>
+      <li><a href="sur-mesure.html">Sur mesure <span aria-hidden="true">→</span></a></li>
+      <li><a href="realisations.html">Réalisations <span aria-hidden="true">→</span></a></li>
+      <li><a href="comment-ca-marche.html">Comment ça marche <span aria-hidden="true">→</span></a></li>
+      <li><a href="a-propos.html">À propos <span aria-hidden="true">→</span></a></li>
+      <li><a href="faq.html">FAQ <span aria-hidden="true">→</span></a></li>
+      <li><a href="contact.html">Contact <span aria-hidden="true">→</span></a></li>
+    </ul>
+    <div class="menu-mobile__ctas">
+      <a class="btn btn--primaire" href="sur-mesure.html#projet">Demander un devis</a>
+      <a class="btn btn--contour" href="connexion.html">Se connecter</a>
+    </div>
+  </div>
+
+  <main id="contenu">
+
+    <section class="page-tete" aria-labelledby="page-titre">
+      <div class="conteneur">
+        <nav class="ariane" aria-label="Fil d'Ariane">
+          <ol><li><a href="index.html">Accueil</a></li><li aria-current="page">À propos</li></ol>
+        </nav>
+        <p class="surtitre">À propos</p>
+        <h1 class="page-tete__titre" id="page-titre">Né pour <em>les équipes.</em></h1>
+        <p class="page-tete__texte">LA CAMISETA crée des maillots de football personnalisés pour les clubs, les équipes de futsal, les associations, les écoles, les entreprises et les groupes d'amis.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="conteneur deux-col">
+        <div>
+          <p class="surtitre">Notre histoire</p>
+          <p class="manifeste" style="margin-top:1rem">Un maillot, <em>c'est une identité.</em></p>
+        </div>
+        <div class="texte-long">
+          <p>Lancée en <strong>2022</strong>, LA CAMISETA est partie d'une conviction simple : toutes les équipes méritent un maillot qui leur ressemble, pas seulement les grands clubs.</p>
+          <p>Aujourd'hui, la marque se relance avec une ambition claire : rendre la personnalisation accessible, que vous choisissiez un <strong>modèle du catalogue</strong> ou une <strong>création entièrement sur mesure</strong>.</p>
+          <p>Du terrain du dimanche au tournoi d'entreprise, chaque maillot est pensé pour porter les couleurs, l'histoire et l'énergie de ceux qui le portent.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--grise" aria-labelledby="valeurs-titre">
+      <div class="conteneur">
+        <div class="section__tete"><div><p class="surtitre">Ce qui nous guide</p><h2 class="section__titre" id="valeurs-titre">Nos valeurs</h2></div></div>
+        <ul class="valeurs">
+          <li class="valeur"><h3>Identité</h3><p>Votre maillot doit vous ressembler. On écoute avant de dessiner.</p></li>
+          <li class="valeur"><h3>Exigence</h3><p>Un design soigné, des détails justes, un rendu à la hauteur de votre équipe.</p></li>
+          <li class="valeur"><h3>Proximité</h3><p>Un interlocuteur unique qui vous accompagne de l'idée jusqu'au terrain.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="offres-titre">
+      <div class="conteneur deux-col">
+        <div class="mosaique" aria-hidden="true">
+          <div style="background:#0B0D10"><img src="assets/img/maillots/volcan-avant.svg" alt=""></div>
+          <div style="background:#F2F4F6"><img src="assets/img/maillots/clasico-82-avant.svg" alt=""></div>
+          <div style="background:#FF5A1F"><img src="assets/img/maillots/origen-avant.svg" alt=""></div>
+          <div style="background:#2457FF"><img src="assets/img/maillots/sala-avant.svg" alt=""></div>
+        </div>
+        <div class="texte-long">
+          <p class="surtitre">Deux façons de créer</p>
+          <h2 class="section__titre" id="offres-titre" style="color:var(--noir)">Catalogue ou sur mesure</h2>
+          <p>Nos <strong>modèles disponibles</strong> sont prêts à recevoir vos noms et numéros. Pour aller plus loin, la <strong>création sur mesure</strong> part de vos idées pour imaginer un maillot unique.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.5rem">
+            <a class="btn btn--noir" href="maillots.html">Voir les maillots <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--contour" href="sur-mesure.html">Lancer mon projet</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-bande" aria-labelledby="cta-titre">
+      <div class="conteneur cta-bande__inner">
+        <div>
+          <h2 class="cta-bande__titre" id="cta-titre">Votre équipe mérite son maillot.</h2>
+          <p style="margin-top:1rem">Parlez-nous de votre projet : nous revenons vers vous avec une proposition adaptée.</p>
+        </div>
+        <div class="cta-bande__actions"><a class="btn btn--noir" href="sur-mesure.html">Demander un devis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied__grille">
+        <div class="pied__marque">
+          <a class="logo" href="index.html"><span class="logo__symbole" aria-hidden="true"></span>La Camiseta</a>
+          <p>Maillots de football personnalisés pour clubs, futsal, associations et entreprises. Un maillot qui vous ressemble.</p>
+        </div>
+        <div>
+          <h2 class="pied__titre">Boutique</h2>
+          <ul class="pied__liste">
+            <li><a href="maillots.html">Nos maillots</a></li>
+            <li><a href="sur-mesure.html">Création sur mesure</a></li>
+            <li><a href="realisations.html">Réalisations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="pied__titre">Aide</h2>
+          <ul class="pied__liste">
+            <li><a href="comment-ca-marche.html">Comment ça marche</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="pied__titre">La marque</h2>
+          <ul class="pied__liste">
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="connexion.html">Mon compte</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pied__bas">
+        <p>© 2026 LA CAMISETA. Tarifs et délais affichés : données de démonstration.</p>
+        <ul>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="cgv.html">CGV</a></li>
+          <li><a href="confidentialite.html">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

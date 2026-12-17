@@ -127,8 +127,35 @@
     changerVue('avant');
   });
 
+  /* ---------- Départ depuis un modèle du catalogue (?modele=slug) ---------- */
+  function appliquerModele(design) {
+    ['motif', 'couleur1', 'couleur2', 'couleur3', 'col'].forEach((n) => {
+      const radio = atelier.querySelector(`input[name="${n}"][value="${CSS.escape(design[n] || '')}"]`);
+      if (radio) radio.checked = true;
+    });
+    atelier.elements.manches.checked = !!design.manches;
+  }
+
   restaurer();
   rendre();
+
+  const modele = new URLSearchParams(location.search).get('modele');
+  if (modele) {
+    fetch('data/maillots.json')
+      .then((r) => r.json())
+      .then((maillots) => {
+        const m = maillots.find((x) => x.slug === modele);
+        if (!m) return;
+        appliquerModele(m.design);
+        rendre();
+        const info = document.getElementById('info-modele');
+        if (info) {
+          info.textContent = `Point de départ : le modèle ${m.nom}. Modifiez-le librement.`;
+          info.hidden = false;
+        }
+      })
+      .catch(() => { /* pas de modèle : l'atelier reste utilisable */ });
+  }
 
   /* ======================================================================
      Formulaire de projet : validation côté client

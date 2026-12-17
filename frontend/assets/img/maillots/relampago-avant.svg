@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" role="img">
 <defs>
   <clipPath id="mc"><path d="M160 38 C140 44 118 50 100 58 L30 132 L74 178 L108 150 C112 230 110 330 112 404 Q200 418 288 404 C290 330 288 230 292 150 L326 178 L370 132 L300 58 C282 50 260 44 240 38 C228 64 172 64 160 38 Z"/></clipPath>
-  <linearGradient id="mdg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C8102E"/></linearGradient>
+  <linearGradient id="mdg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D0021B"/></linearGradient>
   <linearGradient id="mvol" x1="0" x2="1">
     <stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset=".22" stop-color="#000" stop-opacity="0"/>
     <stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset=".78" stop-color="#000" stop-opacity="0"/>
@@ -12,7 +12,7 @@
 </defs>
 <g clip-path="url(#mc)">
   <rect width="400" height="440" fill="#FFFFFF"/>
-  <polygon points="80,40 150,40 330,420 260,420" fill="#C8102E"/>
+  <polygon points="80,40 150,40 330,420 260,420" fill="#D0021B"/>
   
   <polygon points="30,132 74,178 84,168 40,122" fill="#0B0D10"/><polygon points="370,132 326,178 316,168 360,122" fill="#0B0D10"/>
   <path d="M141 104 l9 -12 h11 l-9 12z" fill="#0B0D10"/><path d="M250 92 h22 v14 c0 10 -6 16 -11 19 c-5 -3 -11 -9 -11 -19z" fill="none" stroke="#0B0D10" stroke-width="2.5"/>

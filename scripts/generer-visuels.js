@@ -18,3 +18,18 @@ for (const m of maillots) {
   }
 }
 console.log(`${maillots.length * 2} visuels générés dans frontend/assets/img/maillots`);
+
+// Réalisations (collection MongoDB à l'étape base de données)
+const realisations = require(path.join(racine, 'database/donnees-demo/realisations.json'));
+const sortieReal = path.join(racine, 'frontend/assets/img/realisations');
+fs.rmSync(sortieReal, { recursive: true, force: true });
+fs.mkdirSync(sortieReal, { recursive: true });
+for (const r of realisations) {
+  fs.writeFileSync(path.join(sortieReal, `${r.slug}.svg`), genererMaillot({ ...r.design, vue: 'avant' }));
+}
+console.log(`${realisations.length} visuels de réalisations générés`);
+
+// Copie des données pour le front (remplacé par l'API à l'étape back-end)
+fs.mkdirSync(path.join(racine, 'frontend/data'), { recursive: true });
+fs.copyFileSync(path.join(racine, 'database/donnees-demo/maillots.json'), path.join(racine, 'frontend/data/maillots.json'));
+console.log('Données copiées dans frontend/data/maillots.json');

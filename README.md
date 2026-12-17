@@ -26,7 +26,7 @@ la-camiseta/
 
 ## Lancer le site (version statique)
 
-Ouvrir `frontend/index.html` dans un navigateur, ou utiliser l'extension VS Code **Live Server** (clic droit > *Open with Live Server*).
+Depuis la racine du projet : `npx serve frontend -l 3000`, puis ouvrir http://localhost:3000/index.html (la fiche produit charge ses données et nécessite donc un serveur).
 
 Régénérer les visuels des maillots après modification de `database/donnees-demo/maillots.json` :
 
@@ -38,7 +38,7 @@ node scripts/generer-visuels.js
 
 - [x] Cadrage
 - [x] Maquettes (design intégré directement en HTML/CSS)
-- [ ] Interfaces statiques (en cours : accueil, catalogue, création sur mesure)
+- [ ] Interfaces statiques (en cours : reste panier, connexion, espace client, back-office, pages légales)
 - [ ] Base de données
 - [ ] Back-end
 - [ ] Front dynamique

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ | LA CAMISETA</title>
+  <meta name="description" content="Questions fréquentes sur les maillots LA CAMISETA : commande, personnalisation, création sur mesure, livraison et compte client.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <p class="bandeau">Clubs, futsal, associations, entreprises : <a href="sur-mesure.html">lancez votre projet sur mesure</a></p>
+
+  <header class="entete">
+    <div class="conteneur entete__inner">
+      <a class="logo" href="index.html" aria-label="LA CAMISETA, accueil">
+        <span class="logo__symbole" aria-hidden="true"></span>La Camiseta
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__liste">
+          <li><a class="nav__lien" href="maillots.html">Nos maillots</a></li>
+          <li><a class="nav__lien" href="sur-mesure.html">Sur mesure</a></li>
+          <li><a class="nav__lien" href="realisations.html">Réalisations</a></li>
+          <li><a class="nav__lien" href="comment-ca-marche.html">Comment ça marche</a></li>
+        </ul>
+      </nav>
+
+      <div class="actions">
+        <a class="icone-btn" href="maillots.html" aria-label="Rechercher un maillot">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        </a>
+        <a class="icone-btn cache-mobile" href="connexion.html" aria-label="Mon compte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+        </a>
+        <a class="icone-btn" href="panier.html" aria-label="Panier, 0 article">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="compteur" aria-hidden="true">0</span>
+        </a>
+        <button class="icone-btn burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu-mobile" id="menu-mobile" aria-label="Menu" role="dialog" aria-modal="true">
+    <div class="menu-mobile__haut">
+      <span class="logo"><span class="logo__symbole" aria-hidden="true"></span>La Camiseta</span>
+      <button class="icone-btn" type="button" data-fermer-menu aria-label="Fermer le menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <ul class="menu-mobile__liste">
+      <li><a href="maillots.html">Nos maillots <span aria-hidden="true">→</span></a></li>
+      <li><a href="sur-mesure.html">Sur mesure <span aria-hidden="true">→</span></a></li>
+      <li><a href="realisations.html">Réalisations <span aria-hidden="true">→</span></a></li>
+      <li><a href="comment-ca-marche.html">Comment ça marche <span aria-hidden="true">→</span></a></li>
+      <li><a href="a-propos.html">À propos <span aria-hidden="true">→</span></a></li>
+      <li><a href="faq.html">FAQ <span aria-hidden="true">→</span></a></li>
+      <li><a href="contact.html">Contact <span aria-hidden="true">→</span></a></li>
+    </ul>
+    <div class="menu-mobile__ctas">
+      <a class="btn btn--primaire" href="sur-mesure.html#projet">Demander un devis</a>
+      <a class="btn btn--contour" href="connexion.html">Se connecter</a>
+    </div>
+  </div>
+
+  <main id="contenu">
+
+    <section class="page-tete" aria-labelledby="page-titre">
+      <div class="conteneur">
+        <nav class="ariane" aria-label="Fil d'Ariane">
+          <ol><li><a href="index.html">Accueil</a></li><li aria-current="page">FAQ</li></ol>
+        </nav>
+        <p class="surtitre">Questions fréquentes</p>
+        <h1 class="page-tete__titre" id="page-titre">On vous <em>répond.</em></h1>
+        <p class="page-tete__texte">Commande, personnalisation, sur mesure : les réponses aux questions les plus courantes. Vous ne trouvez pas la vôtre ? Écrivez-nous.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="conteneur faq">
+        <nav class="faq__nav" aria-label="Thèmes de la FAQ">
+          <ul><li><a href="#commande">Commande</a></li><li><a href="#personnalisation">Personnalisation</a></li><li><a href="#sur-mesure">Création sur mesure</a></li><li><a href="#livraison">Livraison et paiement</a></li><li><a href="#compte">Mon compte</a></li></ul>
+        </nav>
+        <div>
+          <section class="faq__groupe" id="commande" aria-labelledby="commande-titre">
+            <h2 id="commande-titre">Commande</h2>
+            <details class="accordeon">
+              <summary>Comment commander un maillot du catalogue ?</summary>
+              <div class="accordeon__contenu"><p>Choisissez un modèle, sélectionnez la taille, ajoutez un nom et un numéro si vous le souhaitez, puis ajoutez-le au panier. Vous validez ensuite la commande depuis votre espace client.</p></div>
+            </details>
+            <details class="accordeon">
+              <summary>Puis-je commander pour toute mon équipe en une fois ?</summary>
+              <div class="accordeon__contenu"><p>Oui. Ajoutez au panier un maillot par joueur avec sa taille et son flocage : les maillots identiques sont regroupés automatiquement.</p></div>
+            </details>
+            <details class="accordeon">
+              <summary>Y a-t-il un minimum de commande ?</summary>
+              <div class="accordeon__contenu"><p>Les minimums de commande seront précisés par LA CAMISETA. <span class="badge-demo">à valider</span></p></div>
+            </details>
+            <details class="accordeon">
+              <summary>Puis-je modifier ma commande après validation ?</summary>
+              <div class="accordeon__contenu"><p>Contactez-nous au plus vite avec votre numéro de commande : tant que la production n'a pas commencé, nous pouvons en général l'ajuster.</p></div>
+            </details>
+          </section>
+          <section class="faq__groupe" id="personnalisation" aria-labelledby="personnalisation-titre">
+            <h2 id="personnalisation-titre">Personnalisation</h2>
+            <details class="accordeon">
+              <summary>Que puis-je personnaliser sur un modèle du catalogue ?</summary>
+              <div class="accordeon__contenu"><p>La taille, le nom (12 caractères maximum) et le numéro (0 à 99) au dos de chaque maillot.</p></div>
+            </details>
+            <details class="accordeon">
+              <summary>Puis-je ajouter le logo de mon club ou un sponsor ?</summary>
+              <div class="accordeon__contenu"><p>Oui, en passant par la <a class="lien-fleche" href="sur-mesure.html">création sur mesure</a> : vous joignez vos logos à votre demande.</p></div>
+            </details>
+            <details class="accordeon">
+              <summary>Comment choisir la bonne taille ?</summary>
+              <div class="accordeon__contenu"><p>Les maillots existent en tailles enfants (6 à 12 ans) et adultes (XS à 3XL). Un guide des tailles détaillé sera ajouté. <span class="badge-demo">à valider</span></p></div>
+            </details>
+          </section>
+          <section class="faq__groupe" id="sur-mesure" aria-labelledby="sur-mesure-titre">
+            <h2 id="sur-mesure-titre">Création sur mesure</h2>
+            <details class="accordeon">
+              <summary>Comment se déroule une création sur mesure ?</summary>
+              <div class="accordeon__contenu"><p>Vous composez une idée dans l'atelier et envoyez votre projet. Nous vous proposons un design et un devis, que vous ajustez jusqu'à validation, puis nous lançons la production.</p></div>
+            </details>
+            <details class="accordeon">
+              <summary>Le devis est-il payant ?</summary>
+              <div class="accordeon__contenu"><p>Non, la demande de devis est gratuite et sans engagement.</p></div>
+            </details>
+            <details class="accordeon">
+              <summary>Quels fichiers puis-je envoyer ?</summary>
+              <div class="accordeon__contenu"><p>Des images PNG, JPG, SVG ou des PDF, jusqu'à 3 fichiers de 5 Mo maximum. Le format vectoriel (SVG, PDF) donne le meilleur rendu.</p></div>
+            </details>
+            <details class="accordeon">
+              <summary>Combien de temps faut-il pour recevoir une proposition ?</summary>
+              <div class="accordeon__contenu"><p>Les délais de réponse et de production seront précisés par LA CAMISETA. <span class="badge-demo">à valider</span></p></div>
+            </details>
+          </section>
+          <section class="faq__groupe" id="livraison" aria-labelledby="livraison-titre">
+            <h2 id="livraison-titre">Livraison et paiement</h2>
+            <details class="accordeon">
+              <summary>Quels sont les délais et frais de livraison ?</summary>
+              <div class="accordeon__contenu"><p>Ils dépendent de la quantité et du type de commande ; les conditions officielles seront publiées par LA CAMISETA. <span class="badge-demo">à valider</span></p></div>
+            </details>
+            <details class="accordeon">
+              <summary>Quels moyens de paiement acceptez-vous ?</summary>
+              <div class="accordeon__contenu"><p>Les moyens de paiement seront précisés lors de la mise en ligne de la boutique. <span class="badge-demo">à valider</span></p></div>
+            </details>
+            <details class="accordeon">
+              <summary>Puis-je retourner un maillot ?</summary>
+              <div class="accordeon__contenu"><p>Les maillots floqués à votre nom sont fabriqués à la demande : les conditions de retour seront détaillées dans les conditions générales de vente. <span class="badge-demo">à valider</span></p></div>
+            </details>
+          </section>
+          <section class="faq__groupe" id="compte" aria-labelledby="compte-titre">
+            <h2 id="compte-titre">Mon compte</h2>
+            <details class="accordeon">
+              <summary>Ai-je besoin d'un compte pour commander ?</summary>
+              <div class="accordeon__contenu"><p>Oui, un compte client permet de valider vos commandes et de suivre vos commandes et demandes de devis.</p></div>
+            </details>
+            <details class="accordeon">
+              <summary>Comment sont protégées mes données ?</summary>
+              <div class="accordeon__contenu"><p>Vos données servent uniquement à traiter vos demandes et commandes. Consultez notre <a class="lien-fleche" href="confidentialite.html">politique de confidentialité</a>.</p></div>
+            </details>
+          </section>
+          <p class="note-demo">Les réponses marquées « à valider » concernent des conditions commerciales qui seront confirmées par LA CAMISETA.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-bande" aria-labelledby="cta-titre">
+      <div class="conteneur cta-bande__inner">
+        <div>
+          <h2 class="cta-bande__titre" id="cta-titre">Encore une question ?</h2>
+          <p style="margin-top:1rem">Notre équipe vous répond directement.</p>
+        </div>
+        <div class="cta-bande__actions"><a class="btn btn--noir" href="contact.html">Nous contacter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied__grille">
+        <div class="pied__marque">
+          <a class="logo" href="index.html"><span class="logo__symbole" aria-hidden="true"></span>La Camiseta</a>
+          <p>Maillots de football personnalisés pour clubs, futsal, associations et entreprises. Un maillot qui vous ressemble.</p>
+        </div>
+        <div>
+          <h2 class="pied__titre">Boutique</h2>
+          <ul class="pied__liste">
+            <li><a href="maillots.html">Nos maillots</a></li>
+            <li><a href="sur-mesure.html">Création sur mesure</a></li>
+            <li><a href="realisations.html">Réalisations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="pied__titre">Aide</h2>
+          <ul class="pied__liste">
+            <li><a href="comment-ca-marche.html">Comment ça marche</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="pied__titre">La marque</h2>
+          <ul class="pied__liste">
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="connexion.html">Mon compte</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pied__bas">
+        <p>© 2026 LA CAMISETA. Tarifs et délais affichés : données de démonstration.</p>
+        <ul>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="cgv.html">CGV</a></li>
+          <li><a href="confidentialite.html">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

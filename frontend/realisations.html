@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Réalisations | LA CAMISETA</title>
+  <meta name="description" content="Découvrez les maillots créés sur mesure par LA CAMISETA pour des clubs, équipes de futsal, associations, écoles et entreprises.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <p class="bandeau">Clubs, futsal, associations, entreprises : <a href="sur-mesure.html">lancez votre projet sur mesure</a></p>
+
+  <header class="entete">
+    <div class="conteneur entete__inner">
+      <a class="logo" href="index.html" aria-label="LA CAMISETA, accueil">
+        <span class="logo__symbole" aria-hidden="true"></span>La Camiseta
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__liste">
+          <li><a class="nav__lien" href="maillots.html">Nos maillots</a></li>
+          <li><a class="nav__lien" href="sur-mesure.html">Sur mesure</a></li>
+          <li><a class="nav__lien" href="realisations.html" aria-current="page">Réalisations</a></li>
+          <li><a class="nav__lien" href="comment-ca-marche.html">Comment ça marche</a></li>
+        </ul>
+      </nav>
+
+      <div class="actions">
+        <a class="icone-btn" href="maillots.html" aria-label="Rechercher un maillot">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        </a>
+        <a class="icone-btn cache-mobile" href="connexion.html" aria-label="Mon compte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+        </a>
+        <a class="icone-btn" href="panier.html" aria-label="Panier, 0 article">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="compteur" aria-hidden="true">0</span>
+        </a>
+        <button class="icone-btn burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu-mobile" id="menu-mobile" aria-label="Menu" role="dialog" aria-modal="true">
+    <div class="menu-mobile__haut">
+      <span class="logo"><span class="logo__symbole" aria-hidden="true"></span>La Camiseta</span>
+      <button class="icone-btn" type="button" data-fermer-menu aria-label="Fermer le menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <ul class="menu-mobile__liste">
+      <li><a href="maillots.html">Nos maillots <span aria-hidden="true">→</span></a></li>
+      <li><a href="sur-mesure.html">Sur mesure <span aria-hidden="true">→</span></a></li>
+      <li><a href="realisations.html">Réalisations <span aria-hidden="true">→</span></a></li>
+      <li><a href="comment-ca-marche.html">Comment ça marche <span aria-hidden="true">→</span></a></li>
+      <li><a href="a-propos.html">À propos <span aria-hidden="true">→</span></a></li>
+      <li><a href="faq.html">FAQ <span aria-hidden="true">→</span></a></li>
+      <li><a href="contact.html">Contact <span aria-hidden="true">→</span></a></li>
+    </ul>
+    <div class="menu-mobile__ctas">
+      <a class="btn btn--primaire" href="sur-mesure.html#projet">Demander un devis</a>
+      <a class="btn btn--contour" href="connexion.html">Se connecter</a>
+    </div>
+  </div>
+
+  <main id="contenu">
+
+    <section class="page-tete" aria-labelledby="page-titre">
+      <div class="conteneur">
+        <nav class="ariane" aria-label="Fil d'Ariane">
+          <ol><li><a href="index.html">Accueil</a></li><li aria-current="page">Réalisations</li></ol>
+        </nav>
+        <p class="surtitre">Réalisations</p>
+        <h1 class="page-tete__titre" id="page-titre">Ils portent <em>leur maillot.</em></h1>
+        <p class="page-tete__texte">Chaque maillot raconte une équipe. Voici quelques créations imaginées avec nos clients, de la première idée au terrain. <span class="badge-demo">exemples démo</span></p>
+      </div>
+    </section>
+
+    <div class="barre-filtres">
+      <div class="conteneur barre-filtres__inner">
+        <div class="filtres" role="group" aria-label="Filtrer par type d'équipe">
+          <button class="puce" type="button" data-filtre="tous" aria-pressed="true">Toutes</button>
+          <button class="puce" type="button" data-filtre="club" aria-pressed="false">Club amateur</button>
+          <button class="puce" type="button" data-filtre="futsal" aria-pressed="false">Futsal</button>
+          <button class="puce" type="button" data-filtre="association" aria-pressed="false">Association</button>
+          <button class="puce" type="button" data-filtre="entreprise" aria-pressed="false">Entreprise</button>
+          <button class="puce" type="button" data-filtre="ecole" aria-pressed="false">École de foot</button>
+          <button class="puce" type="button" data-filtre="amis" aria-pressed="false">Groupe d'amis</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="conteneur" style="padding-bottom:var(--section)">
+      <p class="resultats" data-resultats aria-live="polite">8 réalisations</p>
+      <ul class="grille-realisations" data-catalogue="réalisation">
+          <li data-univers="club">
+            <article class="realisation">
+              <div class="realisation__visuel" style="background:#F2F4F6"><img src="assets/img/realisations/fc-les-rapides.svg" alt="Maillot créé pour FC Les Rapides" width="400" height="440" loading="lazy"></div>
+              <p class="realisation__type" style="color:var(--orange-fonce)">Club amateur · 2024</p>
+              <h2 class="realisation__titre">FC Les Rapides</h2>
+              <p class="realisation__contexte">Un club amateur qui voulait marquer sa montée avec un maillot domicile plus affirmé.</p>
+              <ul class="realisation__tags" aria-label="Choix créatifs"><li>Écharpe orange</li><li>Col V</li><li>Noms et numéros</li></ul>
+            </article>
+          </li>
+          <li data-univers="futsal">
+            <article class="realisation">
+              <div class="realisation__visuel" style="background:#E4E8EC"><img src="assets/img/realisations/futsal-club-cite.svg" alt="Maillot créé pour Futsal Club Cité" width="400" height="440" loading="lazy"></div>
+              <p class="realisation__type" style="color:var(--orange-fonce)">Futsal · 2024</p>
+              <h2 class="realisation__titre">Futsal Club Cité</h2>
+              <p class="realisation__contexte">Une équipe de futsal en salle qui cherchait des couleurs lisibles sous les projecteurs.</p>
+              <ul class="realisation__tags" aria-label="Choix créatifs"><li>Moitiés marine et ciel</li><li>Col rond</li><li>Numéros contrastés</li></ul>
+            </article>
+          </li>
+          <li data-univers="entreprise">
+            <article class="realisation">
+              <div class="realisation__visuel" style="background:#2457FF"><img src="assets/img/realisations/tournoi-inter-services.svg" alt="Maillot créé pour Tournoi inter-services" width="400" height="440" loading="lazy"></div>
+              <p class="realisation__type" style="color:var(--orange-fonce)">Entreprise · 2023</p>
+              <h2 class="realisation__titre">Tournoi inter-services</h2>
+              <p class="realisation__contexte">Une entreprise qui organisait son tournoi annuel et voulait un maillot commun à toutes les équipes.</p>
+              <ul class="realisation__tags" aria-label="Choix créatifs"><li>Chevron cobalt</li><li>Logo de l'entreprise</li><li>Tailles mixtes</li></ul>
+            </article>
+          </li>
+          <li data-univers="association">
+            <article class="realisation">
+              <div class="realisation__visuel" style="background:#F2F4F6"><img src="assets/img/realisations/asso-quartier-sud.svg" alt="Maillot créé pour Asso Quartier Sud" width="400" height="440" loading="lazy"></div>
+              <p class="realisation__type" style="color:var(--orange-fonce)">Association · 2023</p>
+              <h2 class="realisation__titre">Asso Quartier Sud</h2>
+              <p class="realisation__contexte">Une association de quartier qui voulait des maillots fiers et populaires pour ses jeunes.</p>
+              <ul class="realisation__tags" aria-label="Choix créatifs"><li>Cerceaux violets</li><li>Col polo</li><li>Tailles enfants</li></ul>
+            </article>
+          </li>
+          <li data-univers="amis">
+            <article class="realisation">
+              <div class="realisation__visuel" style="background:#FFD100"><img src="assets/img/realisations/five-du-jeudi.svg" alt="Maillot créé pour Five du jeudi" width="400" height="440" loading="lazy"></div>
+              <p class="realisation__type" style="color:var(--orange-fonce)">Groupe d'amis · 2024</p>
+              <h2 class="realisation__titre">Five du jeudi</h2>
+              <p class="realisation__contexte">Une bande d'amis qui joue chaque semaine et voulait enfin un vrai maillot d'équipe.</p>
+              <ul class="realisation__tags" aria-label="Choix créatifs"><li>Bande centrale jaune</li><li>Col V</li><li>Surnoms au dos</li></ul>
+            </article>
+          </li>
+          <li data-univers="ecole">
+            <article class="realisation">
+              <div class="realisation__visuel" style="background:#0B0D10"><img src="assets/img/realisations/ecole-de-foot-les-aiglons.svg" alt="Maillot créé pour École de foot Les Aiglons" width="400" height="440" loading="lazy"></div>
+              <p class="realisation__type" style="color:var(--orange-fonce)">École de foot · 2023</p>
+              <h2 class="realisation__titre">École de foot Les Aiglons</h2>
+              <p class="realisation__contexte">Une école de football qui souhaitait le même maillot de la catégorie U7 jusqu'aux U13.</p>
+              <ul class="realisation__tags" aria-label="Choix créatifs"><li>Rayures bleues</li><li>Col rond</li><li>Tailles enfants</li></ul>
+            </article>
+          </li>
+          <li data-univers="club">
+            <article class="realisation">
+              <div class="realisation__visuel" style="background:#E4E8EC"><img src="assets/img/realisations/veterans-du-dimanche.svg" alt="Maillot créé pour Vétérans du dimanche" width="400" height="440" loading="lazy"></div>
+              <p class="realisation__type" style="color:var(--orange-fonce)">Club amateur · 2022</p>
+              <h2 class="realisation__titre">Vétérans du dimanche</h2>
+              <p class="realisation__contexte">La section vétérans d'un club, attachée aux maillots d'antan, voulait une touche rétro élégante.</p>
+              <ul class="realisation__tags" aria-label="Choix créatifs"><li>Fines rayures bordeaux</li><li>Col polo</li><li>Écusson brodé</li></ul>
+            </article>
+          </li>
+          <li data-univers="futsal">
+            <article class="realisation">
+              <div class="realisation__visuel" style="background:#138A43"><img src="assets/img/realisations/team-sprint-futsal.svg" alt="Maillot créé pour Team Sprint Futsal" width="400" height="440" loading="lazy"></div>
+              <p class="realisation__type" style="color:var(--orange-fonce)">Futsal · 2024</p>
+              <h2 class="realisation__titre">Team Sprint Futsal</h2>
+              <p class="realisation__contexte">Une jeune équipe de futsal qui voulait un design dynamique pour sa première saison en championnat.</p>
+              <ul class="realisation__tags" aria-label="Choix créatifs"><li>Dégradé vert et noir</li><li>Col V</li><li>Noms et numéros</li></ul>
+            </article>
+          </li>
+      </ul>
+      <p class="aucun-resultat" data-aucun-resultat hidden>Pas encore de réalisation dans cette catégorie. Et si la prochaine était la vôtre ?</p>
+    </div>
+
+    <section class="cta-bande" aria-labelledby="cta-titre">
+      <div class="conteneur cta-bande__inner">
+        <div>
+          <h2 class="cta-bande__titre" id="cta-titre">Et si la prochaine, c'était vous ?</h2>
+          <p style="margin-top:1rem">Racontez-nous votre équipe : nous imaginons le maillot qui lui ressemble.</p>
+        </div>
+        <div class="cta-bande__actions"><a class="btn btn--noir" href="sur-mesure.html">Lancer mon projet <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied__grille">
+        <div class="pied__marque">
+          <a class="logo" href="index.html"><span class="logo__symbole" aria-hidden="true"></span>La Camiseta</a>
+          <p>Maillots de football personnalisés pour clubs, futsal, associations et entreprises. Un maillot qui vous ressemble.</p>
+        </div>
+        <div>
+          <h2 class="pied__titre">Boutique</h2>
+          <ul class="pied__liste">
+            <li><a href="maillots.html">Nos maillots</a></li>
+            <li><a href="sur-mesure.html">Création sur mesure</a></li>
+            <li><a href="realisations.html">Réalisations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="pied__titre">Aide</h2>
+          <ul class="pied__liste">
+            <li><a href="comment-ca-marche.html">Comment ça marche</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="pied__titre">La marque</h2>
+          <ul class="pied__liste">
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="connexion.html">Mon compte</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pied__bas">
+        <p>© 2026 LA CAMISETA. Tarifs et délais affichés : données de démonstration.</p>
+        <ul>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="cgv.html">CGV</a></li>
+          <li><a href="confidentialite.html">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
