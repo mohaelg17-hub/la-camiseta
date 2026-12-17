@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LA CAMISETA | Maillots de football personnalisés</title>
+  <meta name="description" content="Maillots de football personnalisés pour clubs, équipes de futsal, associations et entreprises. Choisissez un modèle à personnaliser ou lancez une création 100 % sur mesure.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <p class="bandeau">Clubs, futsal, associations, entreprises : <a href="sur-mesure.html">lancez votre projet sur mesure</a></p>
+
+  <header class="entete">
+    <div class="conteneur entete__inner">
+      <a class="logo" href="index.html" aria-label="LA CAMISETA, accueil">
+        <span class="logo__symbole" aria-hidden="true"></span>La Camiseta
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__liste">
+          <li><a class="nav__lien" href="maillots.html">Nos maillots</a></li>
+          <li><a class="nav__lien" href="sur-mesure.html">Sur mesure</a></li>
+          <li><a class="nav__lien" href="realisations.html">Réalisations</a></li>
+          <li><a class="nav__lien" href="comment-ca-marche.html">Comment ça marche</a></li>
+        </ul>
+      </nav>
+
+      <div class="actions">
+        <a class="icone-btn" href="maillots.html" aria-label="Rechercher un maillot">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        </a>
+        <a class="icone-btn cache-mobile" href="connexion.html" aria-label="Mon compte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+        </a>
+        <a class="icone-btn" href="panier.html" aria-label="Panier, 0 article">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="compteur" aria-hidden="true">0</span>
+        </a>
+        <button class="icone-btn burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu-mobile" id="menu-mobile" aria-label="Menu" role="dialog" aria-modal="true">
+    <div class="menu-mobile__haut">
+      <span class="logo"><span class="logo__symbole" aria-hidden="true"></span>La Camiseta</span>
+      <button class="icone-btn" type="button" data-fermer-menu aria-label="Fermer le menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <ul class="menu-mobile__liste">
+      <li><a href="maillots.html">Nos maillots <span aria-hidden="true">→</span></a></li>
+      <li><a href="sur-mesure.html">Sur mesure <span aria-hidden="true">→</span></a></li>
+      <li><a href="realisations.html">Réalisations <span aria-hidden="true">→</span></a></li>
+      <li><a href="comment-ca-marche.html">Comment ça marche <span aria-hidden="true">→</span></a></li>
+      <li><a href="a-propos.html">À propos <span aria-hidden="true">→</span></a></li>
+      <li><a href="faq.html">FAQ <span aria-hidden="true">→</span></a></li>
+      <li><a href="contact.html">Contact <span aria-hidden="true">→</span></a></li>
+    </ul>
+    <div class="menu-mobile__ctas">
+      <a class="btn btn--primaire" href="devis.html">Demander un devis</a>
+      <a class="btn btn--contour" href="connexion.html">Se connecter</a>
+    </div>
+  </div>
+
+  <main id="contenu">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-titre">
+      <div class="conteneur hero__inner">
+        <div>
+          <p class="surtitre">Maillots de football personnalisés</p>
+          <h1 class="hero__titre" id="hero-titre">Un maillot<br>qui vous <em>ressemble.</em></h1>
+          <p class="hero__texte">Choisissez un modèle et personnalisez-le, ou imaginez avec nous un maillot unique, de l'idée jusqu'au terrain.</p>
+          <div class="hero__ctas">
+            <a class="btn btn--primaire" href="maillots.html">
+              Voir les maillots
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--contour" href="sur-mesure.html">Lancer mon projet</a>
+          </div>
+          <ul class="hero__puces">
+            <li>Clubs &amp; associations</li>
+            <li>Futsal</li>
+            <li>Entreprises</li>
+            <li>Groupes d'amis</li>
+          </ul>
+        </div>
+        <div class="hero__visuel">
+          <img src="assets/img/maillots/relampago-avant.svg" alt="Maillot Relámpago, blanc à écharpe rouge" width="400" height="440">
+          <img src="assets/img/maillots/volcan-arriere.svg" alt="" width="400" height="440">
+        </div>
+      </div>
+    </section>
+
+    <!-- DEUX OFFRES -->
+    <section class="section" aria-labelledby="offres-titre">
+      <div class="conteneur">
+        <div class="section__tete">
+          <div>
+            <p class="surtitre">Deux façons de créer</p>
+            <h2 class="section__titre" id="offres-titre">Prêt à porter ou 100&nbsp;% unique</h2>
+          </div>
+        </div>
+
+        <div class="offres">
+          <article class="offre offre--modeles">
+            <div class="offre__visuel" aria-hidden="true">
+              <img src="assets/img/maillots/origen-avant.svg" alt="" width="400" height="440">
+              <img src="assets/img/maillots/relampago-avant.svg" alt="" width="400" height="440">
+              <img src="assets/img/maillots/clasico-82-avant.svg" alt="" width="400" height="440">
+            </div>
+            <div class="offre__contenu">
+              <span class="offre__num">01 · Modèles disponibles</span>
+              <h3 class="offre__titre">Choisissez, personnalisez</h3>
+              <p class="offre__texte">Des designs déjà conçus, prêts à recevoir vos couleurs, noms, numéros et logo.</p>
+              <ul class="offre__liste">
+                <li>Nom et numéro au dos</li>
+                <li>Choix des tailles pour toute l'équipe</li>
+                <li>Commande en ligne</li>
+              </ul>
+              <a class="btn btn--noir" href="maillots.html">
+                Voir les maillots
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="offre offre--mesure">
+            <div class="offre__visuel" aria-hidden="true">
+              <svg class="offre__croquis" viewBox="0 0 240 240" fill="none">
+                <path d="M88 22 L60 30 L22 58 L40 104 L66 92 L66 220 Q120 228 174 220 L174 92 L200 104 L218 58 L180 30 L152 22 Q120 46 88 22 Z" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 5" stroke-linejoin="round"/>
+                <path d="M88 22 Q120 46 152 22" stroke="#FF5A1F" stroke-width="5" stroke-linecap="round"/>
+                <polygon points="70,170 174,110 174,132 70,192" fill="#FF5A1F"/>
+                <rect x="132" y="58" width="22" height="22" stroke="#2457FF" stroke-width="2"/>
+                <path d="M154 69 H214" stroke="#A9B0BA" stroke-width="1"/>
+                <text x="214" y="64" fill="#A9B0BA" font-size="9" font-family="Inter, sans-serif" text-anchor="end">LOGO</text>
+                <path d="M120 34 V6 H200" stroke="#A9B0BA" stroke-width="1"/>
+                <text x="200" y="4" fill="#A9B0BA" font-size="9" font-family="Inter, sans-serif" text-anchor="end">COL</text>
+                <path d="M100 160 H20" stroke="#A9B0BA" stroke-width="1"/>
+                <text x="20" y="155" fill="#A9B0BA" font-size="9" font-family="Inter, sans-serif">OBLIQUE</text>
+              </svg>
+            </div>
+            <div class="offre__contenu">
+              <span class="offre__num">02 · Création sur mesure</span>
+              <h3 class="offre__titre">Imaginons votre maillot</h3>
+              <p class="offre__texte">Un accompagnement complet : vos idées, votre identité, un design unique pensé avec vous.</p>
+              <ul class="offre__liste">
+                <li>Échange sur votre projet</li>
+                <li>Proposition de design</li>
+                <li>Ajustements jusqu'à validation</li>
+              </ul>
+              <a class="btn btn--primaire" href="sur-mesure.html">
+                Lancer mon projet
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- UNIVERS -->
+    <section class="section section--grise" aria-labelledby="univers-titre">
+      <div class="conteneur">
+        <div class="section__tete">
+          <div>
+            <p class="surtitre">Explorer</p>
+            <h2 class="section__titre" id="univers-titre">Trouvez votre univers</h2>
+          </div>
+          <a class="lien-fleche" href="maillots.html">Tous les maillots <span aria-hidden="true">→</span></a>
+        </div>
+
+        <ul class="defilement">
+          <li><a class="univers" href="maillots.html?univers=classique">
+            <img src="assets/img/maillots/capitan-avant.svg" alt="" width="400" height="440">
+            <h3 class="univers__nom">Classiques</h3><span class="univers__voir">Découvrir</span></a></li>
+          <li><a class="univers univers--noir" href="maillots.html?univers=moderne">
+            <img src="assets/img/maillots/relampago-avant.svg" alt="" width="400" height="440">
+            <h3 class="univers__nom">Modernes</h3><span class="univers__voir">Découvrir</span></a></li>
+          <li><a class="univers univers--orange" href="maillots.html?univers=audacieux">
+            <img src="assets/img/maillots/volcan-avant.svg" alt="" width="400" height="440">
+            <h3 class="univers__nom">Audacieux</h3><span class="univers__voir">Découvrir</span></a></li>
+          <li><a class="univers" href="maillots.html?univers=retro">
+            <img src="assets/img/maillots/clasico-82-avant.svg" alt="" width="400" height="440">
+            <h3 class="univers__nom">Rétro</h3><span class="univers__voir">Découvrir</span></a></li>
+          <li><a class="univers univers--bleu" href="maillots.html?univers=futsal">
+            <img src="assets/img/maillots/sala-avant.svg" alt="" width="400" height="440">
+            <h3 class="univers__nom">Futsal</h3><span class="univers__voir">Découvrir</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- NOUVEAUTÉS -->
+    <section class="section" aria-labelledby="nouveautes-titre">
+      <div class="conteneur">
+        <div class="section__tete">
+          <div>
+            <p class="surtitre">Nouveautés</p>
+            <h2 class="section__titre" id="nouveautes-titre">Les derniers modèles</h2>
+          </div>
+          <a class="lien-fleche" href="maillots.html">Voir tout <span aria-hidden="true">→</span></a>
+        </div>
+
+        <ul class="grille-produits">
+          <li class="produit">
+            <div class="produit__visuel">
+              <span class="produit__etiquette produit__etiquette--nouveau">Nouveau</span>
+              <img class="vue-avant" src="assets/img/maillots/volcan-avant.svg" alt="Maillot Volcan, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/volcan-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h3 class="produit__nom"><a href="maillot.html?m=volcan">Volcan</a></h3>
+            <p class="produit__meta">Audacieux · Personnalisable</p>
+            <p class="produit__prix">dès 39,90 € <span class="badge-demo">démo</span></p>
+          </li>
+          <li class="produit">
+            <div class="produit__visuel">
+              <span class="produit__etiquette produit__etiquette--nouveau">Nouveau</span>
+              <img class="vue-avant" src="assets/img/maillots/relampago-avant.svg" alt="Maillot Relámpago, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/relampago-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h3 class="produit__nom"><a href="maillot.html?m=relampago">Relámpago</a></h3>
+            <p class="produit__meta">Moderne · Personnalisable</p>
+            <p class="produit__prix">dès 36,90 € <span class="badge-demo">démo</span></p>
+          </li>
+          <li class="produit">
+            <div class="produit__visuel">
+              <img class="vue-avant" src="assets/img/maillots/clasico-82-avant.svg" alt="Maillot Clásico 82, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/clasico-82-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h3 class="produit__nom"><a href="maillot.html?m=clasico-82">Clásico 82</a></h3>
+            <p class="produit__meta">Rétro · Personnalisable</p>
+            <p class="produit__prix">dès 34,90 € <span class="badge-demo">démo</span></p>
+          </li>
+          <li class="produit">
+            <div class="produit__visuel">
+              <img class="vue-avant" src="assets/img/maillots/sala-avant.svg" alt="Maillot Sala, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/sala-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h3 class="produit__nom"><a href="maillot.html?m=sala">Sala</a></h3>
+            <p class="produit__meta">Futsal · Personnalisable</p>
+            <p class="produit__prix">dès 32,90 € <span class="badge-demo">démo</span></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- COMMENT ÇA MARCHE -->
+    <section class="section section--grise" aria-labelledby="etapes-titre">
+      <div class="conteneur">
+        <div class="section__tete">
+          <div>
+            <p class="surtitre">Sur mesure</p>
+            <h2 class="section__titre" id="etapes-titre">De l'idée au terrain</h2>
+            <p class="section__intro">Une création sur mesure se déroule en quatre étapes, avec un interlocuteur unique du début à la fin.</p>
+          </div>
+          <a class="lien-fleche" href="comment-ca-marche.html">En savoir plus <span aria-hidden="true">→</span></a>
+        </div>
+
+        <ol class="etapes">
+          <li class="etape">
+            <span class="etape__num" aria-hidden="true">01</span>
+            <h3 class="etape__titre">Votre demande</h3>
+            <p>Décrivez votre projet, vos couleurs et joignez vos logos ou inspirations.</p>
+          </li>
+          <li class="etape">
+            <span class="etape__num" aria-hidden="true">02</span>
+            <h3 class="etape__titre">Le design</h3>
+            <p>Nous imaginons une proposition de maillot fidèle à votre identité.</p>
+          </li>
+          <li class="etape">
+            <span class="etape__num" aria-hidden="true">03</span>
+            <h3 class="etape__titre">La validation</h3>
+            <p>Vous ajustez les détails jusqu'à obtenir le maillot qui vous ressemble.</p>
+          </li>
+          <li class="etape">
+            <span class="etape__num" aria-hidden="true">04</span>
+            <h3 class="etape__titre">La production</h3>
+            <p>Votre commande est fabriquée puis livrée à votre équipe.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- RÉALISATIONS -->
+    <section class="section section--sombre" aria-labelledby="realisations-titre">
+      <div class="conteneur">
+        <div class="section__tete">
+          <div>
+            <p class="surtitre">Réalisations</p>
+            <h2 class="section__titre" id="realisations-titre">Ils portent leur maillot</h2>
+            <p class="section__intro">Des créations imaginées pour des clubs, des équipes et des associations. <span class="badge-demo">exemples démo</span></p>
+          </div>
+          <a class="lien-fleche" href="realisations.html">Toutes les réalisations <span aria-hidden="true">→</span></a>
+        </div>
+
+        <ul class="defilement">
+          <li><a class="realisation" href="realisations.html">
+            <div class="realisation__visuel" style="background:#FF5A1F"><img src="assets/img/maillots/tormenta-avant.svg" alt="Maillot sur mesure jaune et noir écartelé" width="400" height="440" loading="lazy"></div>
+            <p class="realisation__type">Club amateur</p>
+            <h3 class="realisation__titre">FC Les Rapides</h3></a></li>
+          <li><a class="realisation" href="realisations.html">
+            <div class="realisation__visuel" style="background:#2457FF"><img src="assets/img/maillots/cobalto-avant.svg" alt="Maillot sur mesure bleu ciel à chevron marine" width="400" height="440" loading="lazy"></div>
+            <p class="realisation__type">Futsal</p>
+            <h3 class="realisation__titre">Futsal Club Cité</h3></a></li>
+          <li><a class="realisation" href="realisations.html">
+            <div class="realisation__visuel" style="background:#FFD100"><img src="assets/img/maillots/estrella-avant.svg" alt="Maillot sur mesure noir à fines rayures jaunes" width="400" height="440" loading="lazy"></div>
+            <p class="realisation__type">Entreprise</p>
+            <h3 class="realisation__titre">Tournoi inter-services</h3></a></li>
+          <li><a class="realisation" href="realisations.html">
+            <div class="realisation__visuel" style="background:#F2F4F6"><img src="assets/img/maillots/barrio-avant.svg" alt="Maillot sur mesure à cerceaux verts et blancs" width="400" height="440" loading="lazy"></div>
+            <p class="realisation__type">Association</p>
+            <h3 class="realisation__titre">Asso Quartier Sud</h3></a></li>
+          <li><a class="realisation" href="realisations.html">
+            <div class="realisation__visuel" style="background:#E4E8EC"><img src="assets/img/maillots/capitan-avant.svg" alt="Maillot sur mesure bordeaux à col V blanc" width="400" height="440" loading="lazy"></div>
+            <p class="realisation__type">Groupe d'amis</p>
+            <h3 class="realisation__titre">Five du jeudi</h3></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-bande" aria-labelledby="cta-titre">
+      <div class="conteneur cta-bande__inner">
+        <div>
+          <h2 class="cta-bande__titre" id="cta-titre">Votre équipe mérite son maillot.</h2>
+          <p style="margin-top:1rem">Parlez-nous de votre projet : nous revenons vers vous avec une proposition adaptée.</p>
+        </div>
+        <div class="cta-bande__actions">
+          <a class="btn btn--noir" href="devis.html">
+            Demander un devis
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied__grille">
+        <div class="pied__marque">
+          <a class="logo" href="index.html"><span class="logo__symbole" aria-hidden="true"></span>La Camiseta</a>
+          <p>Maillots de football personnalisés pour clubs, futsal, associations et entreprises. Un maillot qui vous ressemble.</p>
+        </div>
+        <div>
+          <h2 class="pied__titre">Boutique</h2>
+          <ul class="pied__liste">
+            <li><a href="maillots.html">Nos maillots</a></li>
+            <li><a href="sur-mesure.html">Création sur mesure</a></li>
+            <li><a href="realisations.html">Réalisations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="pied__titre">Aide</h2>
+          <ul class="pied__liste">
+            <li><a href="comment-ca-marche.html">Comment ça marche</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="pied__titre">La marque</h2>
+          <ul class="pied__liste">
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="connexion.html">Mon compte</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pied__bas">
+        <p>© 2026 LA CAMISETA. Tarifs et délais affichés : données de démonstration.</p>
+        <ul>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="cgv.html">CGV</a></li>
+          <li><a href="confidentialite.html">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

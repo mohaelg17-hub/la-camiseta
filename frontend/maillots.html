@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nos maillots | LA CAMISETA</title>
+  <meta name="description" content="Catalogue LA CAMISETA : maillots de football personnalisables, classiques, modernes, audacieux, rétro et futsal. Ajoutez noms, numéros et logo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <p class="bandeau">Clubs, futsal, associations, entreprises : <a href="sur-mesure.html">lancez votre projet sur mesure</a></p>
+
+  <header class="entete">
+    <div class="conteneur entete__inner">
+      <a class="logo" href="index.html" aria-label="LA CAMISETA, accueil">
+        <span class="logo__symbole" aria-hidden="true"></span>La Camiseta
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__liste">
+          <li><a class="nav__lien" href="maillots.html" aria-current="page">Nos maillots</a></li>
+          <li><a class="nav__lien" href="sur-mesure.html">Sur mesure</a></li>
+          <li><a class="nav__lien" href="realisations.html">Réalisations</a></li>
+          <li><a class="nav__lien" href="comment-ca-marche.html">Comment ça marche</a></li>
+        </ul>
+      </nav>
+
+      <div class="actions">
+        <a class="icone-btn" href="maillots.html" aria-label="Rechercher un maillot">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        </a>
+        <a class="icone-btn cache-mobile" href="connexion.html" aria-label="Mon compte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+        </a>
+        <a class="icone-btn" href="panier.html" aria-label="Panier, 0 article">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="compteur" aria-hidden="true">0</span>
+        </a>
+        <button class="icone-btn burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu-mobile" id="menu-mobile" aria-label="Menu" role="dialog" aria-modal="true">
+    <div class="menu-mobile__haut">
+      <span class="logo"><span class="logo__symbole" aria-hidden="true"></span>La Camiseta</span>
+      <button class="icone-btn" type="button" data-fermer-menu aria-label="Fermer le menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <ul class="menu-mobile__liste">
+      <li><a href="maillots.html">Nos maillots <span aria-hidden="true">→</span></a></li>
+      <li><a href="sur-mesure.html">Sur mesure <span aria-hidden="true">→</span></a></li>
+      <li><a href="realisations.html">Réalisations <span aria-hidden="true">→</span></a></li>
+      <li><a href="comment-ca-marche.html">Comment ça marche <span aria-hidden="true">→</span></a></li>
+      <li><a href="a-propos.html">À propos <span aria-hidden="true">→</span></a></li>
+      <li><a href="faq.html">FAQ <span aria-hidden="true">→</span></a></li>
+      <li><a href="contact.html">Contact <span aria-hidden="true">→</span></a></li>
+    </ul>
+    <div class="menu-mobile__ctas">
+      <a class="btn btn--primaire" href="devis.html">Demander un devis</a>
+      <a class="btn btn--contour" href="connexion.html">Se connecter</a>
+    </div>
+  </div>
+
+  <main id="contenu">
+    <div class="conteneur">
+      <nav class="ariane" aria-label="Fil d'Ariane">
+        <ol><li><a href="index.html">Accueil</a></li><li aria-current="page">Nos maillots</li></ol>
+      </nav>
+      <header class="catalogue__tete">
+        <h1 class="catalogue__titre">Nos maillots <span>(12)</span></h1>
+        <p class="catalogue__intro">Des modèles prêts à personnaliser : ajoutez vos noms, numéros et logo, puis choisissez les tailles de toute l'équipe.</p>
+      </header>
+    </div>
+
+    <div class="barre-filtres">
+      <div class="conteneur barre-filtres__inner">
+        <div class="filtres" role="group" aria-label="Filtrer par univers">
+          <button class="puce" type="button" data-filtre="tous" aria-pressed="true">Tous</button>
+          <button class="puce" type="button" data-filtre="classique" aria-pressed="false">Classiques</button>
+          <button class="puce" type="button" data-filtre="moderne" aria-pressed="false">Modernes</button>
+          <button class="puce" type="button" data-filtre="audacieux" aria-pressed="false">Audacieuxs</button>
+          <button class="puce" type="button" data-filtre="retro" aria-pressed="false">Rétros</button>
+          <button class="puce" type="button" data-filtre="futsal" aria-pressed="false">Futsal</button>
+        </div>
+        <div class="tri">
+          <label for="tri">Trier par</label>
+          <select id="tri">
+            <option value="nouveautes">Nouveautés</option>
+            <option value="prix-asc">Prix croissant</option>
+            <option value="prix-desc">Prix décroissant</option>
+            <option value="nom">Nom (A-Z)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="conteneur">
+      <p class="resultats" data-resultats aria-live="polite">12 maillots</p>
+      <ul class="grille-produits" data-catalogue>
+          <li class="produit" data-univers="audacieux" data-prix="39.9" data-nom="Volcan">
+            <div class="produit__visuel">
+              <span class="produit__etiquette produit__etiquette--nouveau">Nouveau</span>
+              <img class="vue-avant" src="assets/img/maillots/volcan-avant.svg" alt="Maillot Volcan, noir / orange, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/volcan-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h2 class="produit__nom"><a href="maillot.html?m=volcan">Volcan</a></h2>
+            <p class="produit__meta">Audacieux · Noir / Orange</p>
+            <p class="produit__prix">dès 39,90 € <span class="badge-demo">démo</span></p>
+            <div class="produit__couleurs" aria-hidden="true"><span style="background:#0B0D10"></span><span style="background:#FF5A1F"></span></div>
+          </li>
+          <li class="produit" data-univers="moderne" data-prix="36.9" data-nom="Relámpago">
+            <div class="produit__visuel">
+              <span class="produit__etiquette produit__etiquette--nouveau">Nouveau</span>
+              <img class="vue-avant" src="assets/img/maillots/relampago-avant.svg" alt="Maillot Relámpago, blanc / rouge, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/relampago-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h2 class="produit__nom"><a href="maillot.html?m=relampago">Relámpago</a></h2>
+            <p class="produit__meta">Moderne · Blanc / Rouge</p>
+            <p class="produit__prix">dès 36,90 € <span class="badge-demo">démo</span></p>
+            <div class="produit__couleurs" aria-hidden="true"><span style="background:#FFFFFF"></span><span style="background:#C8102E"></span></div>
+          </li>
+          <li class="produit" data-univers="retro" data-prix="34.9" data-nom="Clásico 82">
+            <div class="produit__visuel">
+              
+              <img class="vue-avant" src="assets/img/maillots/clasico-82-avant.svg" alt="Maillot Clásico 82, blanc / vert, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/clasico-82-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h2 class="produit__nom"><a href="maillot.html?m=clasico-82">Clásico 82</a></h2>
+            <p class="produit__meta">Rétro · Blanc / Vert</p>
+            <p class="produit__prix">dès 34,90 € <span class="badge-demo">démo</span></p>
+            <div class="produit__couleurs" aria-hidden="true"><span style="background:#FFFFFF"></span><span style="background:#0E6B3A"></span></div>
+          </li>
+          <li class="produit" data-univers="futsal" data-prix="32.9" data-nom="Sala">
+            <div class="produit__visuel">
+              
+              <img class="vue-avant" src="assets/img/maillots/sala-avant.svg" alt="Maillot Sala, bleu / blanc, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/sala-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h2 class="produit__nom"><a href="maillot.html?m=sala">Sala</a></h2>
+            <p class="produit__meta">Futsal · Bleu / Blanc</p>
+            <p class="produit__prix">dès 32,90 € <span class="badge-demo">démo</span></p>
+            <div class="produit__couleurs" aria-hidden="true"><span style="background:#2457FF"></span><span style="background:#FFFFFF"></span></div>
+          </li>
+          <li class="produit" data-univers="classique" data-prix="29.9" data-nom="Origen">
+            <div class="produit__visuel">
+              
+              <img class="vue-avant" src="assets/img/maillots/origen-avant.svg" alt="Maillot Origen, blanc / noir, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/origen-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h2 class="produit__nom"><a href="maillot.html?m=origen">Origen</a></h2>
+            <p class="produit__meta">Classique · Blanc / Noir</p>
+            <p class="produit__prix">dès 29,90 € <span class="badge-demo">démo</span></p>
+            <div class="produit__couleurs" aria-hidden="true"><span style="background:#FFFFFF"></span><span style="background:#0B0D10"></span></div>
+          </li>
+          <li class="produit" data-univers="classique" data-prix="29.9" data-nom="Capitán">
+            <div class="produit__visuel">
+              
+              <img class="vue-avant" src="assets/img/maillots/capitan-avant.svg" alt="Maillot Capitán, bordeaux / blanc, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/capitan-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h2 class="produit__nom"><a href="maillot.html?m=capitan">Capitán</a></h2>
+            <p class="produit__meta">Classique · Bordeaux / Blanc</p>
+            <p class="produit__prix">dès 29,90 € <span class="badge-demo">démo</span></p>
+            <div class="produit__couleurs" aria-hidden="true"><span style="background:#6E1423"></span><span style="background:#FFFFFF"></span></div>
+          </li>
+          <li class="produit" data-univers="classique" data-prix="31.9" data-nom="Arena">
+            <div class="produit__visuel">
+              <span class="produit__etiquette produit__etiquette--nouveau">Nouveau</span>
+              <img class="vue-avant" src="assets/img/maillots/arena-avant.svg" alt="Maillot Arena, rouge / blanc, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/arena-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h2 class="produit__nom"><a href="maillot.html?m=arena">Arena</a></h2>
+            <p class="produit__meta">Classique · Rouge / Blanc</p>
+            <p class="produit__prix">dès 31,90 € <span class="badge-demo">démo</span></p>
+            <div class="produit__couleurs" aria-hidden="true"><span style="background:#D0021B"></span><span style="background:#FFFFFF"></span></div>
+          </li>
+          <li class="produit" data-univers="moderne" data-prix="36.9" data-nom="Cobalto">
+            <div class="produit__visuel">
+              
+              <img class="vue-avant" src="assets/img/maillots/cobalto-avant.svg" alt="Maillot Cobalto, ciel / marine, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/cobalto-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h2 class="produit__nom"><a href="maillot.html?m=cobalto">Cobalto</a></h2>
+            <p class="produit__meta">Moderne · Ciel / Marine</p>
+            <p class="produit__prix">dès 36,90 € <span class="badge-demo">démo</span></p>
+            <div class="produit__couleurs" aria-hidden="true"><span style="background:#6CABDD"></span><span style="background:#0D2240"></span></div>
+          </li>
+          <li class="produit" data-univers="moderne" data-prix="36.9" data-nom="Medina">
+            <div class="produit__visuel">
+              
+              <img class="vue-avant" src="assets/img/maillots/medina-avant.svg" alt="Maillot Medina, blanc / rouge, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/medina-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h2 class="produit__nom"><a href="maillot.html?m=medina">Medina</a></h2>
+            <p class="produit__meta">Moderne · Blanc / Rouge</p>
+            <p class="produit__prix">dès 36,90 € <span class="badge-demo">démo</span></p>
+            <div class="produit__couleurs" aria-hidden="true"><span style="background:#FFFFFF"></span><span style="background:#D0021B"></span></div>
+          </li>
+          <li class="produit" data-univers="audacieux" data-prix="39.9" data-nom="Tormenta">
+            <div class="produit__visuel">
+              
+              <img class="vue-avant" src="assets/img/maillots/tormenta-avant.svg" alt="Maillot Tormenta, jaune / noir, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/tormenta-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h2 class="produit__nom"><a href="maillot.html?m=tormenta">Tormenta</a></h2>
+            <p class="produit__meta">Audacieux · Jaune / Noir</p>
+            <p class="produit__prix">dès 39,90 € <span class="badge-demo">démo</span></p>
+            <div class="produit__couleurs" aria-hidden="true"><span style="background:#FFD100"></span><span style="background:#0B0D10"></span></div>
+          </li>
+          <li class="produit" data-univers="retro" data-prix="34.9" data-nom="Barrio">
+            <div class="produit__visuel">
+              
+              <img class="vue-avant" src="assets/img/maillots/barrio-avant.svg" alt="Maillot Barrio, vert / blanc, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/barrio-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h2 class="produit__nom"><a href="maillot.html?m=barrio">Barrio</a></h2>
+            <p class="produit__meta">Rétro · Vert / Blanc</p>
+            <p class="produit__prix">dès 34,90 € <span class="badge-demo">démo</span></p>
+            <div class="produit__couleurs" aria-hidden="true"><span style="background:#FFFFFF"></span><span style="background:#138A43"></span></div>
+          </li>
+          <li class="produit" data-univers="futsal" data-prix="32.9" data-nom="Estrella">
+            <div class="produit__visuel">
+              
+              <img class="vue-avant" src="assets/img/maillots/estrella-avant.svg" alt="Maillot Estrella, noir / jaune, vue de face" width="400" height="440" loading="lazy">
+              <img class="vue-arriere" src="assets/img/maillots/estrella-arriere.svg" alt="" width="400" height="440" loading="lazy">
+            </div>
+            <h2 class="produit__nom"><a href="maillot.html?m=estrella">Estrella</a></h2>
+            <p class="produit__meta">Futsal · Noir / Jaune</p>
+            <p class="produit__prix">dès 32,90 € <span class="badge-demo">démo</span></p>
+            <div class="produit__couleurs" aria-hidden="true"><span style="background:#0B0D10"></span><span style="background:#FFD100"></span></div>
+          </li>
+      </ul>
+      <p class="aucun-resultat" data-aucun-resultat hidden>Aucun maillot dans cet univers pour le moment.</p>
+
+      <aside class="encart-mesure" aria-labelledby="encart-titre">
+        <p class="surtitre">Vous ne trouvez pas votre bonheur ?</p>
+        <h2 id="encart-titre">Créons votre maillot de A à Z</h2>
+        <p>Couleurs, motifs, col, logo : avec la création sur mesure, votre maillot est imaginé rien que pour votre équipe.</p>
+        <a class="btn btn--primaire" href="sur-mesure.html">Lancer mon projet</a>
+      </aside>
+
+      <p class="note-demo">Les prix affichés sont des données de démonstration, à valider par LA CAMISETA.</p>
+    </div>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied__grille">
+        <div class="pied__marque">
+          <a class="logo" href="index.html"><span class="logo__symbole" aria-hidden="true"></span>La Camiseta</a>
+          <p>Maillots de football personnalisés pour clubs, futsal, associations et entreprises. Un maillot qui vous ressemble.</p>
+        </div>
+        <div>
+          <h2 class="pied__titre">Boutique</h2>
+          <ul class="pied__liste">
+            <li><a href="maillots.html">Nos maillots</a></li>
+            <li><a href="sur-mesure.html">Création sur mesure</a></li>
+            <li><a href="realisations.html">Réalisations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="pied__titre">Aide</h2>
+          <ul class="pied__liste">
+            <li><a href="comment-ca-marche.html">Comment ça marche</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="pied__titre">La marque</h2>
+          <ul class="pied__liste">
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="connexion.html">Mon compte</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pied__bas">
+        <p>© 2026 LA CAMISETA. Tarifs et délais affichés : données de démonstration.</p>
+        <ul>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="cgv.html">CGV</a></li>
+          <li><a href="confidentialite.html">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
